@@ -1,0 +1,1938 @@
+{
+  "artifacts": [
+    {
+      "architecture": null,
+      "digest": {
+        "sha256": "414805cfe64c6082fc4f39568169296205cd56c9014f18d64f009ffa3c810caa"
+      },
+      "format": "file"
+    },
+    {
+      "architecture": null,
+      "digest": {
+        "sha256": "c9d76615d81e98fc4c2408763dc84f5bbdc68711c51f6cd135cfdfbe4be91d53"
+      },
+      "format": "directory"
+    }
+  ],
+  "captures": [],
+  "environments": [
+    {
+      "architecture": "unknown",
+      "id": "Chromium@158.0.8127.37",
+      "isolation": "process",
+      "platform": "unknown"
+    }
+  ],
+  "evidence_format": 2,
+  "providers": [
+    {
+      "id": "rea-analysis-view",
+      "name": "REA analysis view projection",
+      "version": "1"
+    },
+    {
+      "id": "rea-javascript-application",
+      "name": "REA JavaScript application analyzer",
+      "version": "1"
+    },
+    {
+      "id": "rea-playwright-browser-scenario",
+      "name": "REA Playwright browser scenario capture provider",
+      "version": "1"
+    },
+    {
+      "id": "rea-web-script-export",
+      "name": "REA captured script export",
+      "version": "1"
+    }
+  ],
+  "records": [
+    {
+      "analysis_profile": null,
+      "authority": "controlled-replay",
+      "confidence": "observed",
+      "environment": {
+        "architecture": "unknown",
+        "id": "Chromium@158.0.8127.37",
+        "isolation": "process",
+        "platform": "unknown"
+      },
+      "evidence_format": 2,
+      "evidence_id": "ev_b208f9912738c8359891552fa090bb5f7dbb3ccbb54185a7e57ce0f98d198e1b",
+      "evidence_links": [],
+      "limitations": [
+        "Event sequence records provider receipt order; simultaneous browser causality is not inferred.",
+        "Network content is retained only when selected; Playwright response-body bytes are API results and are not guaranteed to match wire bytes.",
+        "Request bytes are limited to what Playwright exposes; not_exposed does not establish body absence or multipart file coverage.",
+        "Network content reads settle within 5 seconds each and the observer does not request bodies from unfinished responses.",
+        "Captured response-body bytes are the result of Playwright's Response.body() API. Playwright may satisfy that API with a credentialed follow-up load of the request URL when CDP has no body, so transaction and event links do not verify that retained bytes came from the original network transaction.",
+        "Playwright scenario events do not expose request initiator stacks; receipt order does not prove causality.",
+        "Storage values are hashed only after declared-secret redaction.",
+        "Browser host platform and architecture were not observed."
+      ],
+      "locations": [],
+      "normalized_result": {
+        "browser": {
+          "cleanup": "terminated-owned-process",
+          "mode": "launch",
+          "process_ownership": "provider-owned",
+          "product": "Chromium",
+          "version": "158.0.8127.37"
+        },
+        "completeness": {
+          "equality_eligible": true,
+          "missing_sections": [],
+          "status": "complete",
+          "truncated_sections": []
+        },
+        "duration_ms": 4512,
+        "events": {
+          "dropped": 0,
+          "items": [
+            {
+              "failure": null,
+              "header_names": [
+                "accept-language",
+                "sec-ch-ua",
+                "sec-ch-ua-mobile",
+                "sec-ch-ua-platform",
+                "upgrade-insecure-requests",
+                "user-agent"
+              ],
+              "kind": "request",
+              "method": "GET",
+              "observed_at": "2026-12-02T09:12:03.814Z",
+              "redirected_from_transaction_id": null,
+              "redirected_from_transaction_state": "root",
+              "resource_type": "document",
+              "sequence": 1,
+              "status": null,
+              "step_index": 0,
+              "transaction_id": "request-1",
+              "url": {
+                "origin": "https://www.hackerrank.com",
+                "query_parameter_names": [],
+                "redacted": false,
+                "url": "https://www.hackerrank.com/challenges/solve-me-first/problem"
+              }
+            },
+            {
+              "failure": null,
+              "header_names": [
+                "akamai-cache-status",
+                "content-length",
+                "content-security-policy-report-only",
+                "content-type",
+                "date",
+                "expires",
+                "mime-version",
+                "referrer-policy",
+                "server",
+                "strict-transport-security"
+              ],
+              "kind": "response",
+              "method": "GET",
+              "redirected_from_transaction_id": null,
+              "redirected_from_transaction_state": "root",
+              "resource_type": "document",
+              "sequence": 2,
+              "status": 403,
+              "step_index": 0,
+              "transaction_id": "request-1",
+              "url": {
+                "origin": "https://www.hackerrank.com",
+                "query_parameter_names": [],
+                "redacted": false,
+                "url": "https://www.hackerrank.com/challenges/solve-me-first/problem"
+              }
+            },
+            {
+              "body": {
+                "state": "not_requested"
+              },
+              "headers": {
+                "items": [
+                  {
+                    "name": ":authority",
+                    "redacted": false,
+                    "value": "www.hackerrank.com"
+                  },
+                  {
+                    "name": ":method",
+                    "redacted": false,
+                    "value": "GET"
+                  },
+                  {
+                    "name": ":path",
+                    "redacted": false,
+                    "value": "/challenges/solve-me-first/problem"
+                  },
+                  {
+                    "name": ":scheme",
+                    "redacted": false,
+                    "value": "https"
+                  },
+                  {
+                    "name": "accept",
+                    "redacted": false,
+                    "value": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"
+                  },
+                  {
+                    "name": "accept-encoding",
+                    "redacted": false,
+                    "value": "gzip, deflate, br, zstd"
+                  },
+                  {
+                    "name": "accept-language",
+                    "redacted": false,
+                    "value": "en-US"
+                  },
+                  {
+                    "name": "priority",
+                    "redacted": false,
+                    "value": "u=0, i"
+                  },
+                  {
+                    "name": "sec-ch-ua",
+                    "redacted": false,
+                    "value": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+                  },
+                  {
+                    "name": "sec-ch-ua-mobile",
+                    "redacted": false,
+                    "value": "?0"
+                  },
+                  {
+                    "name": "sec-ch-ua-platform",
+                    "redacted": false,
+                    "value": "\"Windows\""
+                  },
+                  {
+                    "name": "sec-fetch-dest",
+                    "redacted": false,
+                    "value": "document"
+                  },
+                  {
+                    "name": "sec-fetch-mode",
+                    "redacted": false,
+                    "value": "navigate"
+                  },
+                  {
+                    "name": "sec-fetch-site",
+                    "redacted": false,
+                    "value": "none"
+                  },
+                  {
+                    "name": "sec-fetch-user",
+                    "redacted": false,
+                    "value": "?1"
+                  },
+                  {
+                    "name": "upgrade-insecure-requests",
+                    "redacted": false,
+                    "value": "1"
+                  },
+                  {
+                    "name": "user-agent",
+                    "redacted": false,
+                    "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36"
+                  }
+                ],
+                "state": "captured"
+              },
+              "kind": "network-content",
+              "phase": "request",
+              "sequence": 3,
+              "source_event_sequence": 1,
+              "step_index": 0,
+              "transaction_id": "request-1"
+            },
+            {
+              "elapsed_ms": 97.591,
+              "failure": null,
+              "header_names": [
+                "accept-language",
+                "sec-ch-ua",
+                "sec-ch-ua-mobile",
+                "sec-ch-ua-platform",
+                "upgrade-insecure-requests",
+                "user-agent"
+              ],
+              "kind": "request-finished",
+              "method": "GET",
+              "redirected_from_transaction_id": null,
+              "redirected_from_transaction_state": "root",
+              "resource_type": "document",
+              "sequence": 4,
+              "started_at": "2026-12-02T09:12:03.818Z",
+              "status": null,
+              "step_index": 0,
+              "transaction_id": "request-1",
+              "url": {
+                "origin": "https://www.hackerrank.com",
+                "query_parameter_names": [],
+                "redacted": false,
+                "url": "https://www.hackerrank.com/challenges/solve-me-first/problem"
+              }
+            },
+            {
+              "body": {
+                "bytes": 421,
+                "content": "PEhUTUw+PEhFQUQ+CjxUSVRMRT5BY2Nlc3MgRGVuaWVkPC9USVRMRT4KPC9IRUFEPjxCT0RZPgo8SDE+QWNjZXNzIERlbmllZDwvSDE+CiAKWW91IGRvbid0IGhhdmUgcGVybWlzc2lvbiB0byBhY2Nlc3MgImh0dHAmIzU4OyYjNDc7JiM0Nzt3d3cmIzQ2O2hhY2tlcnJhbmsmIzQ2O2NvbSYjNDc7Y2hhbGxlbmdlcyYjNDc7c29sdmUmIzQ1O21lJiM0NTtmaXJzdCYjNDc7cHJvYmxlbSIgb24gdGhpcyBzZXJ2ZXIuPFA+ClJlZmVyZW5jZSYjMzI7JiMzNTsxOCYjNDY7ODZmOWRhMTcmIzQ2OzE3OTYyMDI3MjMmIzQ2OzNmMTZlNTM1CjxQPmh0dHBzJiM1ODsmIzQ3OyYjNDc7ZXJyb3JzJiM0NjtlZGdlc3VpdGUmIzQ2O25ldCYjNDc7MTgmIzQ2Ozg2ZjlkYTE3JiM0NjsxNzk2MjAyNzIzJiM0NjszZjE2ZTUzNTwvUD4KPC9CT0RZPgo8L0hUTUw+Cg==",
+                "encoding": "base64",
+                "media_type": "text/html",
+                "media_type_source": "content-type-header",
+                "redacted": false,
+                "representation": "playwright-response-body-bytes",
+                "sha256": "74a48c65939649db46de851556249dd746bcd61a7bd2d1716c348f0a5503e583",
+                "state": "captured"
+              },
+              "headers": {
+                "items": [
+                  {
+                    "name": "akamai-cache-status",
+                    "redacted": false,
+                    "value": "NotCacheable from child"
+                  },
+                  {
+                    "name": "content-length",
+                    "redacted": false,
+                    "value": "421"
+                  },
+                  {
+                    "name": "content-security-policy-report-only",
+                    "redacted": false,
+                    "value": "default-src * data: blob: 'unsafe-inline' 'unsafe-eval'; base-uri 'self' *.hackerrank.com; connect-src * data: blob: 'unsafe-inline' 'unsafe-eval'; frame-src 'unsafe-inline' *; img-src * data: blob: 'unsafe-inline'; script-src 'self' data: 'unsafe-inline' 'unsafe-eval' *.chatlio.com *.ads.linkedin.com *.demandbase.com *.firebaseio.com *.hackerrank.com *.hackerrank.io *.linkedin.com *.twitter.com *.wsp.hackerrank.com *.wss.hackerrank.com *.zopim.com api.filepicker.io api.olark.com app-sji.marketo.com bam.nr-data.net cdn.amplitude.com cdn.auryc.com cdn.bizible.com cdn.heapanalytics.com cdn.mxpnl.com cdn.optimizely.com cdn.raygun.io cdn.userty.com cdn.walkme.com cdnjs.cloudflare.com connect.facebook.net d1ka33fs6lvw5x.cloudfront.net d1ncy0v3du7k5q.cloudfront.net ds-aksb-a.akamaihd.net googleads.g.doubleclick.net www.gstatic.com hrcdn.net js-agent.newrelic.com js.stripe.com munchkin.marketo.net script.hotjar.com snap.licdn.com ssl.google-analytics.com static.ads-twitter.com static.hotjar.com static.olark.com static.zdassets.com stats.pusher.com use.typekit.net www.google-analytics.com www.google.com www.googleadservices.com www.googletagmanager.com s3.amazonaws.com cdn.pendo.io edge.fullstory.com media.twiliocdn.com *.pendo.hackerrank.com *.private.hackerrank.link download-cdn.perfext.hackerrank.link d2a3h6e71jcifd.cloudfront.net marketo.clearbit.com assets.churnkey.co rs.fullstory.com app.runrehearsals.com data.pendo.io www.vscode-web.hrcdn.net cdn.cookielaw.org hackerrank.chilipiper.com unpkg.com accounts.google.com d2i34c80a0ftze.cloudfront.net; style-src * data: blob: 'unsafe-inline'; worker-src 'self' data: blob:; report-uri https://hackerrank.report-uri.com/r/d/csp/reportOnly"
+                  },
+                  {
+                    "name": "content-type",
+                    "redacted": false,
+                    "value": "text/html"
+                  },
+                  {
+                    "name": "date",
+                    "redacted": false,
+                    "value": "Wed, 02 Dec 2026 09:12:03 GMT"
+                  },
+                  {
+                    "name": "expires",
+                    "redacted": false,
+                    "value": "Wed, 02 Dec 2026 09:12:03 GMT"
+                  },
+                  {
+                    "name": "mime-version",
+                    "redacted": false,
+                    "value": "1.0"
+                  },
+                  {
+                    "name": "referrer-policy",
+                    "redacted": false,
+                    "value": "strict-origin-when-cross-origin"
+                  },
+                  {
+                    "name": "server",
+                    "redacted": false,
+                    "value": "AkamaiGHost"
+                  },
+                  {
+                    "name": "strict-transport-security",
+                    "redacted": false,
+                    "value": "max-age=31536000 ; includeSubDomains ; preload"
+                  }
+                ],
+                "state": "captured"
+              },
+              "kind": "network-content",
+              "phase": "response",
+              "sequence": 5,
+              "source_event_sequence": 2,
+              "step_index": 1,
+              "transaction_id": "request-1"
+            }
+          ],
+          "omissions": {
+            "by_kind": [],
+            "network_transaction_range": null,
+            "network_transactions": []
+          },
+          "retained": 5
+        },
+        "limitations": [
+          "Event sequence records provider receipt order; simultaneous browser causality is not inferred.",
+          "Network content is retained only when selected; Playwright response-body bytes are API results and are not guaranteed to match wire bytes.",
+          "Request bytes are limited to what Playwright exposes; not_exposed does not establish body absence or multipart file coverage.",
+          "Network content reads settle within 5 seconds each and the observer does not request bodies from unfinished responses.",
+          "Captured response-body bytes are the result of Playwright's Response.body() API. Playwright may satisfy that API with a credentialed follow-up load of the request URL when CDP has no body, so transaction and event links do not verify that retained bytes came from the original network transaction.",
+          "Playwright scenario events do not expose request initiator stacks; receipt order does not prove causality.",
+          "Storage values are hashed only after declared-secret redaction."
+        ],
+        "scenario": {
+          "action_count": 1,
+          "event_families": [],
+          "limits": {
+            "max_event_allocation_bytes": 4194304,
+            "max_events": 10000,
+            "max_network_body_allocation_bytes": 1048576,
+            "max_network_body_bytes": 65536,
+            "max_network_header_allocation_bytes": 1048576,
+            "max_network_metadata_allocation_bytes": 1048576,
+            "max_network_transactions": 1024,
+            "max_total_event_allocation_bytes": 16777216
+          },
+          "network_content": {
+            "header_values": true,
+            "request_body": false,
+            "response_body": true
+          },
+          "secret_references": [],
+          "start_origin": "https://www.hackerrank.com"
+        },
+        "steps": [
+          {
+            "action": "goto_start",
+            "after_url": {
+              "origin": "https://www.hackerrank.com",
+              "query_parameter_names": [],
+              "redacted": false,
+              "url": "https://www.hackerrank.com/challenges/solve-me-first/problem"
+            },
+            "artifacts": {
+              "accessibility": {
+                "state": "not_requested"
+              },
+              "dom": {
+                "state": "not_requested"
+              },
+              "history": {
+                "state": "not_requested"
+              },
+              "screenshot": {
+                "state": "not_requested"
+              },
+              "storage": {
+                "state": "not_requested"
+              },
+              "url": {
+                "state": "not_requested"
+              }
+            },
+            "before_url": {
+              "origin": null,
+              "query_parameter_names": [],
+              "redacted": false,
+              "url": "about:blank"
+            },
+            "completeness": {
+              "equality_eligible": true,
+              "missing_sections": [],
+              "status": "complete",
+              "truncated_sections": []
+            },
+            "elapsed_ms": 361,
+            "error": null,
+            "event_sequence_end": 4,
+            "event_sequence_start": 1,
+            "status": "completed",
+            "step_id": "scenario_start",
+            "step_index": 0
+          },
+          {
+            "action": "wait_for_timeout",
+            "after_url": {
+              "origin": "https://www.hackerrank.com",
+              "query_parameter_names": [],
+              "redacted": false,
+              "url": "https://www.hackerrank.com/challenges/solve-me-first/problem"
+            },
+            "artifacts": {
+              "accessibility": {
+                "state": "not_requested"
+              },
+              "dom": {
+                "state": "not_requested"
+              },
+              "history": {
+                "state": "not_requested"
+              },
+              "screenshot": {
+                "state": "not_requested"
+              },
+              "storage": {
+                "state": "not_requested"
+              },
+              "url": {
+                "state": "captured",
+                "value": {
+                  "origin": "https://www.hackerrank.com",
+                  "query_parameter_names": [],
+                  "redacted": false,
+                  "url": "https://www.hackerrank.com/challenges/solve-me-first/problem"
+                }
+              }
+            },
+            "before_url": {
+              "origin": "https://www.hackerrank.com",
+              "query_parameter_names": [],
+              "redacted": false,
+              "url": "https://www.hackerrank.com/challenges/solve-me-first/problem"
+            },
+            "completeness": {
+              "equality_eligible": true,
+              "missing_sections": [],
+              "status": "complete",
+              "truncated_sections": []
+            },
+            "elapsed_ms": 4013,
+            "error": null,
+            "event_sequence_end": 5,
+            "event_sequence_start": 5,
+            "status": "completed",
+            "step_id": "settle",
+            "step_index": 1
+          }
+        ]
+      },
+      "operation": "capture_browser_scenario",
+      "parameters": {
+        "actions": [
+          {
+            "action": "wait_for_timeout",
+            "duration_ms": 4000,
+            "step_id": "settle"
+          }
+        ],
+        "browser": {
+          "executable_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+          "headless": true,
+          "mode": "launch"
+        },
+        "capture": {
+          "after_each_step": [],
+          "at_end": [
+            "url"
+          ],
+          "events": [],
+          "limits": {
+            "max_event_allocation_bytes": 4194304,
+            "max_events": 10000,
+            "max_network_body_allocation_bytes": 1048576,
+            "max_network_body_bytes": 65536,
+            "max_network_header_allocation_bytes": 1048576,
+            "max_network_metadata_allocation_bytes": 1048576,
+            "max_network_transactions": 1024,
+            "max_total_event_allocation_bytes": 16777216
+          },
+          "network": {
+            "header_values": true,
+            "request_body": false,
+            "response_body": true
+          }
+        },
+        "environment": {
+          "color_scheme": "light",
+          "locale": "en-US",
+          "reduced_motion": "reduce",
+          "service_workers": "block",
+          "timezone": "UTC",
+          "viewport": {
+            "device_scale_factor": 1,
+            "height": 720,
+            "width": 1280
+          }
+        },
+        "scenario_sha256": "f368422b0f660f03028dbb5104851dbcaa4569f511a92763ab8551b7272bc5ee",
+        "secrets": [],
+        "start_url": {
+          "query": [],
+          "url": "https://www.hackerrank.com/challenges/solve-me-first/problem"
+        },
+        "storage": {
+          "cookies": [],
+          "local_storage": [],
+          "session_storage": []
+        }
+      },
+      "predicate_type": "rea.browser-scenario-capture",
+      "provider": {
+        "id": "rea-playwright-browser-scenario",
+        "name": "REA Playwright browser scenario capture provider",
+        "version": "1"
+      },
+      "raw_result": null,
+      "relationship_coverage": null,
+      "subject": {
+        "identity": {
+          "kind": "unknown",
+          "reason": "not-observed"
+        },
+        "local_path": null,
+        "name": null
+      }
+    },
+    {
+      "analysis_profile": null,
+      "authority": "controlled-replay",
+      "confidence": "derived",
+      "environment": {
+        "architecture": "unknown",
+        "id": "Chromium@158.0.8127.37",
+        "isolation": "process",
+        "platform": "unknown"
+      },
+      "evidence_format": 2,
+      "evidence_id": "ev_d9b6cea5d2bb6e7d482635f7ffc9fc6c47ffcb1f22bdb06fdd70db4b45e0b75d",
+      "evidence_links": [
+        "ev_fd6290ec3d319a17aa2cabe5514fd8d9227264480f09360a8da1bd90af54a47f"
+      ],
+      "limitations": [
+        "Event sequence records provider receipt order; simultaneous browser causality is not inferred.",
+        "Network content is retained only when selected; Playwright response-body bytes are API results and are not guaranteed to match wire bytes.",
+        "Request bytes are limited to what Playwright exposes; not_exposed does not establish body absence or multipart file coverage.",
+        "Network content reads settle within 5 seconds each and the observer does not request bodies from unfinished responses.",
+        "Captured response-body bytes are the result of Playwright's Response.body() API. Playwright may satisfy that API with a credentialed follow-up load of the request URL when CDP has no body, so transaction and event links do not verify that retained bytes came from the original network transaction.",
+        "Playwright scenario events do not expose request initiator stacks; receipt order does not prove causality.",
+        "Storage values are hashed only after declared-secret redaction.",
+        "Some selected network content was unavailable; per-transaction content states retain the reason.",
+        "Browser host platform and architecture were not observed."
+      ],
+      "locations": [],
+      "normalized_result": {
+        "artifact": null,
+        "coverage": {
+          "examined": 1,
+          "exhausted": true,
+          "next_offset": null,
+          "status": "complete-within-view",
+          "total": 1
+        },
+        "kind": "summary",
+        "limitations": [
+          "Event sequence records provider receipt order; simultaneous browser causality is not inferred.",
+          "Network content is retained only when selected; Playwright response-body bytes are API results and are not guaranteed to match wire bytes.",
+          "Request bytes are limited to what Playwright exposes; not_exposed does not establish body absence or multipart file coverage.",
+          "Network content reads settle within 5 seconds each and the observer does not request bodies from unfinished responses.",
+          "Captured response-body bytes are the result of Playwright's Response.body() API. Playwright may satisfy that API with a credentialed follow-up load of the request URL when CDP has no body, so transaction and event links do not verify that retained bytes came from the original network transaction.",
+          "Playwright scenario events do not expose request initiator stacks; receipt order does not prove causality.",
+          "Storage values are hashed only after declared-secret redaction.",
+          "Some selected network content was unavailable; per-transaction content states retain the reason.",
+          "Browser host platform and architecture were not observed."
+        ],
+        "parent_digest": "fd6290ec3d319a17aa2cabe5514fd8d9227264480f09360a8da1bd90af54a47f",
+        "parent_evidence_id": "ev_fd6290ec3d319a17aa2cabe5514fd8d9227264480f09360a8da1bd90af54a47f",
+        "parent_operation": "capture_browser_scenario",
+        "summary": {
+          "browser": {
+            "cleanup": "terminated-owned-process",
+            "mode": "launch",
+            "process_ownership": "provider-owned",
+            "product": "Chromium",
+            "version": "158.0.8127.37"
+          },
+          "completeness": {
+            "equality_eligible": false,
+            "missing_sections": [
+              "events"
+            ],
+            "status": "incomplete",
+            "truncated_sections": []
+          },
+          "duration_ms": 5503,
+          "events": {
+            "by_kind": [
+              {
+                "count": 4,
+                "kind": "network-content"
+              },
+              {
+                "count": 2,
+                "kind": "request"
+              },
+              {
+                "count": 2,
+                "kind": "request-finished"
+              },
+              {
+                "count": 2,
+                "kind": "response"
+              }
+            ],
+            "dropped": 0,
+            "omissions": {
+              "by_kind": [],
+              "network_transaction_range": null,
+              "network_transactions": 0
+            },
+            "retained": 10
+          },
+          "final_accessibility": {
+            "accessibility": {
+              "state": "not_requested"
+            },
+            "focus": "last-step",
+            "focus_step_index": 1,
+            "step_index": null
+          },
+          "limitation_count": 9,
+          "network": {
+            "ambiguous_transactions": 0,
+            "by_origin": [
+              {
+                "origin": "https://www.hackerrank.com",
+                "transactions": 2
+              }
+            ],
+            "by_resource_type": [
+              {
+                "resource_type": "document",
+                "transactions": 2
+              }
+            ],
+            "by_status_class": [
+              {
+                "status_class": "3xx",
+                "transactions": 1
+              },
+              {
+                "status_class": "4xx",
+                "transactions": 1
+              }
+            ],
+            "failed_transactions": 0,
+            "selected": true,
+            "transactions": 2,
+            "without_request": 0
+          },
+          "scenario": {
+            "action_count": 1,
+            "event_families": [],
+            "limits": {
+              "max_event_allocation_bytes": 4194304,
+              "max_events": 10000,
+              "max_network_body_allocation_bytes": 1048576,
+              "max_network_body_bytes": 65536,
+              "max_network_header_allocation_bytes": 1048576,
+              "max_network_metadata_allocation_bytes": 1048576,
+              "max_network_transactions": 1024,
+              "max_total_event_allocation_bytes": 16777216
+            },
+            "network_content": {
+              "header_values": true,
+              "request_body": false,
+              "response_body": true
+            },
+            "secret_references": [],
+            "start_origin": "https://www.hackerrank.com"
+          },
+          "steps": [
+            {
+              "action": "goto_start",
+              "after_url": {
+                "origin": "https://www.hackerrank.com",
+                "query_parameter_names": [],
+                "redacted": false,
+                "url": "https://www.hackerrank.com/test-v2/sample"
+              },
+              "before_url": {
+                "origin": null,
+                "query_parameter_names": [],
+                "redacted": false,
+                "url": "about:blank"
+              },
+              "completeness": "complete",
+              "elapsed_ms": 1351,
+              "error": null,
+              "events": {
+                "sequence_end": 9,
+                "sequence_start": 1
+              },
+              "sections": {
+                "captured": [],
+                "missing": [],
+                "truncated": []
+              },
+              "status": "completed",
+              "step_id": "scenario_start",
+              "step_index": 0
+            },
+            {
+              "action": "wait_for_timeout",
+              "after_url": {
+                "origin": "https://www.hackerrank.com",
+                "query_parameter_names": [],
+                "redacted": false,
+                "url": "https://www.hackerrank.com/test-v2/sample"
+              },
+              "completeness": "complete",
+              "elapsed_ms": 4009,
+              "error": null,
+              "events": {
+                "sequence_end": 10,
+                "sequence_start": 10
+              },
+              "sections": {
+                "captured": [
+                  "url"
+                ],
+                "missing": [],
+                "truncated": []
+              },
+              "status": "completed",
+              "step_id": "settle",
+              "step_index": 1
+            }
+          ]
+        },
+        "unknowns": [
+          "Step states record one controlled replay; they do not establish the application's current state.",
+          "Event step references record receipt attribution; they do not prove an action caused a transaction."
+        ],
+        "view": {
+          "kind": "summary"
+        },
+        "view_digest": "ce436f0964d0bc6ba296e8d85bc59f1af6760138807f3953590585a5c0078f90"
+      },
+      "operation": "inspect_analysis_view",
+      "parameters": {
+        "parent_evidence_id": "ev_fd6290ec3d319a17aa2cabe5514fd8d9227264480f09360a8da1bd90af54a47f",
+        "view": {
+          "kind": "summary"
+        }
+      },
+      "predicate_type": "rea.analysis-view",
+      "provider": {
+        "id": "rea-analysis-view",
+        "name": "REA analysis view projection",
+        "version": "1"
+      },
+      "raw_result": null,
+      "relationship_coverage": null,
+      "subject": {
+        "identity": {
+          "kind": "unknown",
+          "reason": "derived-from-linked-evidence"
+        },
+        "local_path": null,
+        "name": null
+      }
+    },
+    {
+      "analysis_profile": null,
+      "authority": "controlled-replay",
+      "confidence": "derived",
+      "environment": {
+        "architecture": "unknown",
+        "id": "Chromium@158.0.8127.37",
+        "isolation": "process",
+        "platform": "unknown"
+      },
+      "evidence_format": 2,
+      "evidence_id": "ev_fc2047b7cfd04da6ce7cc79e4aa651a1eea76314847e72ac2ef3e020fecf1df4",
+      "evidence_links": [
+        "ev_b208f9912738c8359891552fa090bb5f7dbb3ccbb54185a7e57ce0f98d198e1b"
+      ],
+      "limitations": [
+        "Event sequence records provider receipt order; simultaneous browser causality is not inferred.",
+        "Network content is retained only when selected; Playwright response-body bytes are API results and are not guaranteed to match wire bytes.",
+        "Request bytes are limited to what Playwright exposes; not_exposed does not establish body absence or multipart file coverage.",
+        "Network content reads settle within 5 seconds each and the observer does not request bodies from unfinished responses.",
+        "Captured response-body bytes are the result of Playwright's Response.body() API. Playwright may satisfy that API with a credentialed follow-up load of the request URL when CDP has no body, so transaction and event links do not verify that retained bytes came from the original network transaction.",
+        "Playwright scenario events do not expose request initiator stacks; receipt order does not prove causality.",
+        "Storage values are hashed only after declared-secret redaction.",
+        "Browser host platform and architecture were not observed."
+      ],
+      "locations": [],
+      "normalized_result": {
+        "artifact": null,
+        "coverage": {
+          "examined": 1,
+          "exhausted": true,
+          "next_offset": null,
+          "status": "complete-within-view",
+          "total": 1
+        },
+        "kind": "summary",
+        "limitations": [
+          "Event sequence records provider receipt order; simultaneous browser causality is not inferred.",
+          "Network content is retained only when selected; Playwright response-body bytes are API results and are not guaranteed to match wire bytes.",
+          "Request bytes are limited to what Playwright exposes; not_exposed does not establish body absence or multipart file coverage.",
+          "Network content reads settle within 5 seconds each and the observer does not request bodies from unfinished responses.",
+          "Captured response-body bytes are the result of Playwright's Response.body() API. Playwright may satisfy that API with a credentialed follow-up load of the request URL when CDP has no body, so transaction and event links do not verify that retained bytes came from the original network transaction.",
+          "Playwright scenario events do not expose request initiator stacks; receipt order does not prove causality.",
+          "Storage values are hashed only after declared-secret redaction.",
+          "Browser host platform and architecture were not observed."
+        ],
+        "parent_digest": "b208f9912738c8359891552fa090bb5f7dbb3ccbb54185a7e57ce0f98d198e1b",
+        "parent_evidence_id": "ev_b208f9912738c8359891552fa090bb5f7dbb3ccbb54185a7e57ce0f98d198e1b",
+        "parent_operation": "capture_browser_scenario",
+        "summary": {
+          "browser": {
+            "cleanup": "terminated-owned-process",
+            "mode": "launch",
+            "process_ownership": "provider-owned",
+            "product": "Chromium",
+            "version": "158.0.8127.37"
+          },
+          "completeness": {
+            "equality_eligible": true,
+            "missing_sections": [],
+            "status": "complete",
+            "truncated_sections": []
+          },
+          "duration_ms": 4512,
+          "events": {
+            "by_kind": [
+              {
+                "count": 2,
+                "kind": "network-content"
+              },
+              {
+                "count": 1,
+                "kind": "request"
+              },
+              {
+                "count": 1,
+                "kind": "request-finished"
+              },
+              {
+                "count": 1,
+                "kind": "response"
+              }
+            ],
+            "dropped": 0,
+            "omissions": {
+              "by_kind": [],
+              "network_transaction_range": null,
+              "network_transactions": 0
+            },
+            "retained": 5
+          },
+          "final_accessibility": {
+            "accessibility": {
+              "state": "not_requested"
+            },
+            "focus": "last-step",
+            "focus_step_index": 1,
+            "step_index": null
+          },
+          "limitation_count": 8,
+          "network": {
+            "ambiguous_transactions": 0,
+            "by_origin": [
+              {
+                "origin": "https://www.hackerrank.com",
+                "transactions": 1
+              }
+            ],
+            "by_resource_type": [
+              {
+                "resource_type": "document",
+                "transactions": 1
+              }
+            ],
+            "by_status_class": [
+              {
+                "status_class": "4xx",
+                "transactions": 1
+              }
+            ],
+            "failed_transactions": 0,
+            "selected": true,
+            "transactions": 1,
+            "without_request": 0
+          },
+          "scenario": {
+            "action_count": 1,
+            "event_families": [],
+            "limits": {
+              "max_event_allocation_bytes": 4194304,
+              "max_events": 10000,
+              "max_network_body_allocation_bytes": 1048576,
+              "max_network_body_bytes": 65536,
+              "max_network_header_allocation_bytes": 1048576,
+              "max_network_metadata_allocation_bytes": 1048576,
+              "max_network_transactions": 1024,
+              "max_total_event_allocation_bytes": 16777216
+            },
+            "network_content": {
+              "header_values": true,
+              "request_body": false,
+              "response_body": true
+            },
+            "secret_references": [],
+            "start_origin": "https://www.hackerrank.com"
+          },
+          "steps": [
+            {
+              "action": "goto_start",
+              "after_url": {
+                "origin": "https://www.hackerrank.com",
+                "query_parameter_names": [],
+                "redacted": false,
+                "url": "https://www.hackerrank.com/challenges/solve-me-first/problem"
+              },
+              "before_url": {
+                "origin": null,
+                "query_parameter_names": [],
+                "redacted": false,
+                "url": "about:blank"
+              },
+              "completeness": "complete",
+              "elapsed_ms": 361,
+              "error": null,
+              "events": {
+                "sequence_end": 4,
+                "sequence_start": 1
+              },
+              "sections": {
+                "captured": [],
+                "missing": [],
+                "truncated": []
+              },
+              "status": "completed",
+              "step_id": "scenario_start",
+              "step_index": 0
+            },
+            {
+              "action": "wait_for_timeout",
+              "after_url": {
+                "origin": "https://www.hackerrank.com",
+                "query_parameter_names": [],
+                "redacted": false,
+                "url": "https://www.hackerrank.com/challenges/solve-me-first/problem"
+              },
+              "completeness": "complete",
+              "elapsed_ms": 4013,
+              "error": null,
+              "events": {
+                "sequence_end": 5,
+                "sequence_start": 5
+              },
+              "sections": {
+                "captured": [
+                  "url"
+                ],
+                "missing": [],
+                "truncated": []
+              },
+              "status": "completed",
+              "step_id": "settle",
+              "step_index": 1
+            }
+          ]
+        },
+        "unknowns": [
+          "Step states record one controlled replay; they do not establish the application's current state.",
+          "Event step references record receipt attribution; they do not prove an action caused a transaction."
+        ],
+        "view": {
+          "kind": "summary"
+        },
+        "view_digest": "aa19c281e05ab27c0517f45a13590a620ebf1a4f5adedca88236aed13859c1e7"
+      },
+      "operation": "inspect_analysis_view",
+      "parameters": {
+        "parent_evidence_id": "ev_b208f9912738c8359891552fa090bb5f7dbb3ccbb54185a7e57ce0f98d198e1b",
+        "view": {
+          "kind": "summary"
+        }
+      },
+      "predicate_type": "rea.analysis-view",
+      "provider": {
+        "id": "rea-analysis-view",
+        "name": "REA analysis view projection",
+        "version": "1"
+      },
+      "raw_result": null,
+      "relationship_coverage": null,
+      "subject": {
+        "identity": {
+          "kind": "unknown",
+          "reason": "derived-from-linked-evidence"
+        },
+        "local_path": null,
+        "name": null
+      }
+    },
+    {
+      "analysis_profile": null,
+      "authority": "controlled-replay",
+      "confidence": "observed",
+      "environment": {
+        "architecture": "unknown",
+        "id": "Chromium@158.0.8127.37",
+        "isolation": "process",
+        "platform": "unknown"
+      },
+      "evidence_format": 2,
+      "evidence_id": "ev_fd6290ec3d319a17aa2cabe5514fd8d9227264480f09360a8da1bd90af54a47f",
+      "evidence_links": [],
+      "limitations": [
+        "Event sequence records provider receipt order; simultaneous browser causality is not inferred.",
+        "Network content is retained only when selected; Playwright response-body bytes are API results and are not guaranteed to match wire bytes.",
+        "Request bytes are limited to what Playwright exposes; not_exposed does not establish body absence or multipart file coverage.",
+        "Network content reads settle within 5 seconds each and the observer does not request bodies from unfinished responses.",
+        "Captured response-body bytes are the result of Playwright's Response.body() API. Playwright may satisfy that API with a credentialed follow-up load of the request URL when CDP has no body, so transaction and event links do not verify that retained bytes came from the original network transaction.",
+        "Playwright scenario events do not expose request initiator stacks; receipt order does not prove causality.",
+        "Storage values are hashed only after declared-secret redaction.",
+        "Some selected network content was unavailable; per-transaction content states retain the reason.",
+        "Browser host platform and architecture were not observed."
+      ],
+      "locations": [],
+      "normalized_result": {
+        "browser": {
+          "cleanup": "terminated-owned-process",
+          "mode": "launch",
+          "process_ownership": "provider-owned",
+          "product": "Chromium",
+          "version": "158.0.8127.37"
+        },
+        "completeness": {
+          "equality_eligible": false,
+          "missing_sections": [
+            "events"
+          ],
+          "status": "incomplete",
+          "truncated_sections": []
+        },
+        "duration_ms": 5503,
+        "events": {
+          "dropped": 0,
+          "items": [
+            {
+              "failure": null,
+              "header_names": [
+                "accept-language",
+                "sec-ch-ua",
+                "sec-ch-ua-mobile",
+                "sec-ch-ua-platform",
+                "upgrade-insecure-requests",
+                "user-agent"
+              ],
+              "kind": "request",
+              "method": "GET",
+              "observed_at": "2026-12-02T09:11:56.522Z",
+              "redirected_from_transaction_id": null,
+              "redirected_from_transaction_state": "root",
+              "resource_type": "document",
+              "sequence": 1,
+              "status": null,
+              "step_index": 0,
+              "transaction_id": "request-1",
+              "url": {
+                "origin": "https://www.hackerrank.com",
+                "query_parameter_names": [],
+                "redacted": false,
+                "url": "https://www.hackerrank.com/tests/sample"
+              }
+            },
+            {
+              "failure": null,
+              "header_names": [
+                "akamai-cache-status",
+                "cache-control",
+                "content-encoding",
+                "content-length",
+                "content-security-policy-report-only",
+                "content-type",
+                "date",
+                "location",
+                "referrer-policy",
+                "server",
+                "status",
+                "strict-transport-security",
+                "vary",
+                "x-content-type-options",
+                "x-download-options",
+                "x-frame-options",
+                "x-permitted-cross-domain-policies",
+                "x-request-id",
+                "x-runtime",
+                "x-xss-protection"
+              ],
+              "kind": "response",
+              "method": "GET",
+              "redirected_from_transaction_id": null,
+              "redirected_from_transaction_state": "root",
+              "resource_type": "document",
+              "sequence": 2,
+              "status": 302,
+              "step_index": 0,
+              "transaction_id": "request-1",
+              "url": {
+                "origin": "https://www.hackerrank.com",
+                "query_parameter_names": [],
+                "redacted": false,
+                "url": "https://www.hackerrank.com/tests/sample"
+              }
+            },
+            {
+              "elapsed_ms": 623.0480000376701,
+              "failure": null,
+              "header_names": [
+                "accept-language",
+                "sec-ch-ua",
+                "sec-ch-ua-mobile",
+                "sec-ch-ua-platform",
+                "upgrade-insecure-requests",
+                "user-agent"
+              ],
+              "kind": "request-finished",
+              "method": "GET",
+              "redirected_from_transaction_id": null,
+              "redirected_from_transaction_state": "root",
+              "resource_type": "document",
+              "sequence": 3,
+              "started_at": "2026-12-02T09:11:56.527Z",
+              "status": null,
+              "step_index": 0,
+              "transaction_id": "request-1",
+              "url": {
+                "origin": "https://www.hackerrank.com",
+                "query_parameter_names": [],
+                "redacted": false,
+                "url": "https://www.hackerrank.com/tests/sample"
+              }
+            },
+            {
+              "failure": null,
+              "header_names": [
+                "accept-language",
+                "sec-ch-ua",
+                "sec-ch-ua-mobile",
+                "sec-ch-ua-platform",
+                "upgrade-insecure-requests",
+                "user-agent"
+              ],
+              "kind": "request",
+              "method": "GET",
+              "observed_at": "2026-12-02T09:11:57.147Z",
+              "redirected_from_transaction_id": "request-1",
+              "resource_type": "document",
+              "sequence": 4,
+              "status": null,
+              "step_index": 0,
+              "transaction_id": "request-2",
+              "url": {
+                "origin": "https://www.hackerrank.com",
+                "query_parameter_names": [],
+                "redacted": false,
+                "url": "https://www.hackerrank.com/test-v2/sample"
+              }
+            },
+            {
+              "body": {
+                "state": "not_requested"
+              },
+              "headers": {
+                "items": [
+                  {
+                    "name": ":authority",
+                    "redacted": false,
+                    "value": "www.hackerrank.com"
+                  },
+                  {
+                    "name": ":method",
+                    "redacted": false,
+                    "value": "GET"
+                  },
+                  {
+                    "name": ":path",
+                    "redacted": false,
+                    "value": "/tests/sample"
+                  },
+                  {
+                    "name": ":scheme",
+                    "redacted": false,
+                    "value": "https"
+                  },
+                  {
+                    "name": "accept",
+                    "redacted": false,
+                    "value": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"
+                  },
+                  {
+                    "name": "accept-encoding",
+                    "redacted": false,
+                    "value": "gzip, deflate, br, zstd"
+                  },
+                  {
+                    "name": "accept-language",
+                    "redacted": false,
+                    "value": "en-US"
+                  },
+                  {
+                    "name": "priority",
+                    "redacted": false,
+                    "value": "u=0, i"
+                  },
+                  {
+                    "name": "sec-ch-ua",
+                    "redacted": false,
+                    "value": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+                  },
+                  {
+                    "name": "sec-ch-ua-mobile",
+                    "redacted": false,
+                    "value": "?0"
+                  },
+                  {
+                    "name": "sec-ch-ua-platform",
+                    "redacted": false,
+                    "value": "\"Windows\""
+                  },
+                  {
+                    "name": "sec-fetch-dest",
+                    "redacted": false,
+                    "value": "document"
+                  },
+                  {
+                    "name": "sec-fetch-mode",
+                    "redacted": false,
+                    "value": "navigate"
+                  },
+                  {
+                    "name": "sec-fetch-site",
+                    "redacted": false,
+                    "value": "none"
+                  },
+                  {
+                    "name": "sec-fetch-user",
+                    "redacted": false,
+                    "value": "?1"
+                  },
+                  {
+                    "name": "upgrade-insecure-requests",
+                    "redacted": false,
+                    "value": "1"
+                  },
+                  {
+                    "name": "user-agent",
+                    "redacted": false,
+                    "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36"
+                  }
+                ],
+                "state": "captured"
+              },
+              "kind": "network-content",
+              "phase": "request",
+              "sequence": 5,
+              "source_event_sequence": 1,
+              "step_index": 0,
+              "transaction_id": "request-1"
+            },
+            {
+              "body": {
+                "message": "response.body: Response body is unavailable for redirect responses",
+                "reason": "body-read-failed",
+                "state": "unavailable"
+              },
+              "headers": {
+                "items": [
+                  {
+                    "name": "akamai-cache-status",
+                    "redacted": false,
+                    "value": "NotCacheable from child"
+                  },
+                  {
+                    "name": "cache-control",
+                    "redacted": false,
+                    "value": "no-cache"
+                  },
+                  {
+                    "name": "content-encoding",
+                    "redacted": false,
+                    "value": "gzip"
+                  },
+                  {
+                    "name": "content-length",
+                    "redacted": false,
+                    "value": "120"
+                  },
+                  {
+                    "name": "content-security-policy-report-only",
+                    "redacted": false,
+                    "value": "default-src * data: blob: 'unsafe-inline' 'unsafe-eval'; base-uri 'self' *.hackerrank.com; connect-src * data: blob: 'unsafe-inline' 'unsafe-eval'; frame-src 'unsafe-inline' *; img-src * data: blob: 'unsafe-inline'; script-src 'self' data: 'unsafe-inline' 'unsafe-eval' *.chatlio.com *.ads.linkedin.com *.demandbase.com *.firebaseio.com *.hackerrank.com *.hackerrank.io *.linkedin.com *.twitter.com *.wsp.hackerrank.com *.wss.hackerrank.com *.zopim.com api.filepicker.io api.olark.com app-sji.marketo.com bam.nr-data.net cdn.amplitude.com cdn.auryc.com cdn.bizible.com cdn.heapanalytics.com cdn.mxpnl.com cdn.raygun.io cdn.userty.com cdn.walkme.com cdnjs.cloudflare.com connect.facebook.net d1ka33fs6lvw5x.cloudfront.net d1ncy0v3du7k5q.cloudfront.net ds-aksb-a.akamaihd.net googleads.g.doubleclick.net www.gstatic.com hrcdn.net js-agent.newrelic.com js.stripe.com munchkin.marketo.net script.hotjar.com snap.licdn.com ssl.google-analytics.com static.ads-twitter.com static.hotjar.com static.olark.com static.zdassets.com stats.pusher.com use.typekit.net www.google-analytics.com www.google.com www.googleadservices.com www.googletagmanager.com s3.amazonaws.com cdn.pendo.io edge.fullstory.com media.twiliocdn.com *.pendo.hackerrank.com *.private.hackerrank.link download-cdn.perfext.hackerrank.link d2a3h6e71jcifd.cloudfront.net marketo.clearbit.com; style-src * data: blob: 'unsafe-inline'; worker-src 'self' data: blob:; report-uri https://hackerrank.report-uri.com/r/d/csp/reportOnly"
+                  },
+                  {
+                    "name": "content-security-policy-report-only",
+                    "redacted": false,
+                    "value": "default-src * data: blob: 'unsafe-inline' 'unsafe-eval'; base-uri 'self' *.hackerrank.com; connect-src * data: blob: 'unsafe-inline' 'unsafe-eval'; frame-src 'unsafe-inline' *; img-src * data: blob: 'unsafe-inline'; script-src 'self' data: 'unsafe-inline' 'unsafe-eval' *.chatlio.com *.ads.linkedin.com *.demandbase.com *.firebaseio.com *.hackerrank.com *.hackerrank.io *.linkedin.com *.twitter.com *.wsp.hackerrank.com *.wss.hackerrank.com *.zopim.com api.filepicker.io api.olark.com app-sji.marketo.com bam.nr-data.net cdn.amplitude.com cdn.auryc.com cdn.bizible.com cdn.heapanalytics.com cdn.mxpnl.com cdn.optimizely.com cdn.raygun.io cdn.userty.com cdn.walkme.com cdnjs.cloudflare.com connect.facebook.net d1ka33fs6lvw5x.cloudfront.net d1ncy0v3du7k5q.cloudfront.net ds-aksb-a.akamaihd.net googleads.g.doubleclick.net www.gstatic.com hrcdn.net js-agent.newrelic.com js.stripe.com munchkin.marketo.net script.hotjar.com snap.licdn.com ssl.google-analytics.com static.ads-twitter.com static.hotjar.com static.olark.com static.zdassets.com stats.pusher.com use.typekit.net www.google-analytics.com www.google.com www.googleadservices.com www.googletagmanager.com s3.amazonaws.com cdn.pendo.io edge.fullstory.com media.twiliocdn.com *.pendo.hackerrank.com *.private.hackerrank.link download-cdn.perfext.hackerrank.link d2a3h6e71jcifd.cloudfront.net marketo.clearbit.com assets.churnkey.co rs.fullstory.com app.runrehearsals.com data.pendo.io www.vscode-web.hrcdn.net cdn.cookielaw.org hackerrank.chilipiper.com unpkg.com accounts.google.com d2i34c80a0ftze.cloudfront.net; style-src * data: blob: 'unsafe-inline'; worker-src 'self' data: blob:; report-uri https://hackerrank.report-uri.com/r/d/csp/reportOnly"
+                  },
+                  {
+                    "name": "content-type",
+                    "redacted": false,
+                    "value": "text/html; charset=utf-8"
+                  },
+                  {
+                    "name": "date",
+                    "redacted": false,
+                    "value": "Wed, 02 Dec 2026 09:11:57 GMT"
+                  },
+                  {
+                    "name": "location",
+                    "redacted": false,
+                    "value": "https://www.hackerrank.com/test-v2/sample"
+                  },
+                  {
+                    "name": "referrer-policy",
+                    "redacted": false,
+                    "value": "strict-origin-when-cross-origin"
+                  },
+                  {
+                    "name": "referrer-policy",
+                    "redacted": false,
+                    "value": "strict-origin-when-cross-origin"
+                  },
+                  {
+                    "name": "server",
+                    "redacted": false,
+                    "value": "nginx"
+                  },
+                  {
+                    "name": "status",
+                    "redacted": false,
+                    "value": "302 Found"
+                  },
+                  {
+                    "name": "strict-transport-security",
+                    "redacted": false,
+                    "value": "max-age=31536000 ; includeSubDomains ; preload"
+                  },
+                  {
+                    "name": "vary",
+                    "redacted": false,
+                    "value": "Accept-Encoding"
+                  },
+                  {
+                    "name": "x-content-type-options",
+                    "redacted": false,
+                    "value": "nosniff"
+                  },
+                  {
+                    "name": "x-download-options",
+                    "redacted": false,
+                    "value": "noopen"
+                  },
+                  {
+                    "name": "x-frame-options",
+                    "redacted": false,
+                    "value": "SAMEORIGIN"
+                  },
+                  {
+                    "name": "x-permitted-cross-domain-policies",
+                    "redacted": false,
+                    "value": "none"
+                  },
+                  {
+                    "name": "x-request-id",
+                    "redacted": false,
+                    "value": "de7417ae-f56f-44d5-aced-4c09f718ea4a"
+                  },
+                  {
+                    "name": "x-runtime",
+                    "redacted": false,
+                    "value": "0.018542"
+                  },
+                  {
+                    "name": "x-xss-protection",
+                    "redacted": false,
+                    "value": "1; mode=block"
+                  }
+                ],
+                "state": "captured"
+              },
+              "kind": "network-content",
+              "phase": "response",
+              "sequence": 6,
+              "source_event_sequence": 2,
+              "step_index": 0,
+              "transaction_id": "request-1"
+            },
+            {
+              "failure": null,
+              "header_names": [
+                "akamai-cache-status",
+                "content-length",
+                "content-security-policy-report-only",
+                "content-type",
+                "date",
+                "expires",
+                "mime-version",
+                "referrer-policy",
+                "server",
+                "strict-transport-security"
+              ],
+              "kind": "response",
+              "method": "GET",
+              "redirected_from_transaction_id": "request-1",
+              "resource_type": "document",
+              "sequence": 7,
+              "status": 403,
+              "step_index": 0,
+              "transaction_id": "request-2",
+              "url": {
+                "origin": "https://www.hackerrank.com",
+                "query_parameter_names": [],
+                "redacted": false,
+                "url": "https://www.hackerrank.com/test-v2/sample"
+              }
+            },
+            {
+              "body": {
+                "state": "not_requested"
+              },
+              "headers": {
+                "items": [
+                  {
+                    "name": ":authority",
+                    "redacted": false,
+                    "value": "www.hackerrank.com"
+                  },
+                  {
+                    "name": ":method",
+                    "redacted": false,
+                    "value": "GET"
+                  },
+                  {
+                    "name": ":path",
+                    "redacted": false,
+                    "value": "/test-v2/sample"
+                  },
+                  {
+                    "name": ":scheme",
+                    "redacted": false,
+                    "value": "https"
+                  },
+                  {
+                    "name": "accept",
+                    "redacted": false,
+                    "value": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"
+                  },
+                  {
+                    "name": "accept-encoding",
+                    "redacted": false,
+                    "value": "gzip, deflate, br, zstd"
+                  },
+                  {
+                    "name": "accept-language",
+                    "redacted": false,
+                    "value": "en-US"
+                  },
+                  {
+                    "name": "priority",
+                    "redacted": false,
+                    "value": "u=0, i"
+                  },
+                  {
+                    "name": "sec-ch-ua",
+                    "redacted": false,
+                    "value": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+                  },
+                  {
+                    "name": "sec-ch-ua-mobile",
+                    "redacted": false,
+                    "value": "?0"
+                  },
+                  {
+                    "name": "sec-ch-ua-platform",
+                    "redacted": false,
+                    "value": "\"Windows\""
+                  },
+                  {
+                    "name": "sec-fetch-dest",
+                    "redacted": false,
+                    "value": "document"
+                  },
+                  {
+                    "name": "sec-fetch-mode",
+                    "redacted": false,
+                    "value": "navigate"
+                  },
+                  {
+                    "name": "sec-fetch-site",
+                    "redacted": false,
+                    "value": "none"
+                  },
+                  {
+                    "name": "sec-fetch-user",
+                    "redacted": false,
+                    "value": "?1"
+                  },
+                  {
+                    "name": "upgrade-insecure-requests",
+                    "redacted": false,
+                    "value": "1"
+                  },
+                  {
+                    "name": "user-agent",
+                    "redacted": false,
+                    "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36"
+                  }
+                ],
+                "state": "captured"
+              },
+              "kind": "network-content",
+              "phase": "request",
+              "sequence": 8,
+              "source_event_sequence": 4,
+              "step_index": 0,
+              "transaction_id": "request-2"
+            },
+            {
+              "elapsed_ms": 33.429,
+              "failure": null,
+              "header_names": [
+                "accept-language",
+                "sec-ch-ua",
+                "sec-ch-ua-mobile",
+                "sec-ch-ua-platform",
+                "upgrade-insecure-requests",
+                "user-agent"
+              ],
+              "kind": "request-finished",
+              "method": "GET",
+              "redirected_from_transaction_id": "request-1",
+              "resource_type": "document",
+              "sequence": 9,
+              "started_at": "2026-12-02T09:11:57.150Z",
+              "status": null,
+              "step_index": 0,
+              "transaction_id": "request-2",
+              "url": {
+                "origin": "https://www.hackerrank.com",
+                "query_parameter_names": [],
+                "redacted": false,
+                "url": "https://www.hackerrank.com/test-v2/sample"
+              }
+            },
+            {
+              "body": {
+                "bytes": 394,
+                "content": "PEhUTUw+PEhFQUQ+CjxUSVRMRT5BY2Nlc3MgRGVuaWVkPC9USVRMRT4KPC9IRUFEPjxCT0RZPgo8SDE+QWNjZXNzIERlbmllZDwvSDE+CiAKWW91IGRvbid0IGhhdmUgcGVybWlzc2lvbiB0byBhY2Nlc3MgImh0dHAmIzU4OyYjNDc7JiM0Nzt3d3cmIzQ2O2hhY2tlcnJhbmsmIzQ2O2NvbSYjNDc7dGVzdCYjNDU7djImIzQ3O3NhbXBsZSIgb24gdGhpcyBzZXJ2ZXIuPFA+ClJlZmVyZW5jZSYjMzI7JiMzNTsxOCYjNDY7ODZmOWRhMTcmIzQ2OzE3OTYyMDI3MTcmIzQ2OzNmMTY3ZGNmCjxQPmh0dHBzJiM1ODsmIzQ3OyYjNDc7ZXJyb3JzJiM0NjtlZGdlc3VpdGUmIzQ2O25ldCYjNDc7MTgmIzQ2Ozg2ZjlkYTE3JiM0NjsxNzk2MjAyNzE3JiM0NjszZjE2N2RjZjwvUD4KPC9CT0RZPgo8L0hUTUw+Cg==",
+                "encoding": "base64",
+                "media_type": "text/html",
+                "media_type_source": "content-type-header",
+                "redacted": false,
+                "representation": "playwright-response-body-bytes",
+                "sha256": "62d4760b0b916f14ce893234c1a8e09c0ede665887a3029e6f736464690a1cd9",
+                "state": "captured"
+              },
+              "headers": {
+                "items": [
+                  {
+                    "name": "akamai-cache-status",
+                    "redacted": false,
+                    "value": "NotCacheable from child"
+                  },
+                  {
+                    "name": "content-length",
+                    "redacted": false,
+                    "value": "394"
+                  },
+                  {
+                    "name": "content-security-policy-report-only",
+                    "redacted": false,
+                    "value": "default-src * data: blob: 'unsafe-inline' 'unsafe-eval'; base-uri 'self' *.hackerrank.com; connect-src * data: blob: 'unsafe-inline' 'unsafe-eval'; frame-src 'unsafe-inline' *; img-src * data: blob: 'unsafe-inline'; script-src 'self' data: 'unsafe-inline' 'unsafe-eval' *.chatlio.com *.ads.linkedin.com *.demandbase.com *.firebaseio.com *.hackerrank.com *.hackerrank.io *.linkedin.com *.twitter.com *.wsp.hackerrank.com *.wss.hackerrank.com *.zopim.com api.filepicker.io api.olark.com app-sji.marketo.com bam.nr-data.net cdn.amplitude.com cdn.auryc.com cdn.bizible.com cdn.heapanalytics.com cdn.mxpnl.com cdn.optimizely.com cdn.raygun.io cdn.userty.com cdn.walkme.com cdnjs.cloudflare.com connect.facebook.net d1ka33fs6lvw5x.cloudfront.net d1ncy0v3du7k5q.cloudfront.net ds-aksb-a.akamaihd.net googleads.g.doubleclick.net www.gstatic.com hrcdn.net js-agent.newrelic.com js.stripe.com munchkin.marketo.net script.hotjar.com snap.licdn.com ssl.google-analytics.com static.ads-twitter.com static.hotjar.com static.olark.com static.zdassets.com stats.pusher.com use.typekit.net www.google-analytics.com www.google.com www.googleadservices.com www.googletagmanager.com s3.amazonaws.com cdn.pendo.io edge.fullstory.com media.twiliocdn.com *.pendo.hackerrank.com *.private.hackerrank.link download-cdn.perfext.hackerrank.link d2a3h6e71jcifd.cloudfront.net marketo.clearbit.com assets.churnkey.co rs.fullstory.com app.runrehearsals.com data.pendo.io www.vscode-web.hrcdn.net cdn.cookielaw.org hackerrank.chilipiper.com unpkg.com accounts.google.com d2i34c80a0ftze.cloudfront.net; style-src * data: blob: 'unsafe-inline'; worker-src 'self' data: blob:; report-uri https://hackerrank.report-uri.com/r/d/csp/reportOnly"
+                  },
+                  {
+                    "name": "content-type",
+                    "redacted": false,
+                    "value": "text/html"
+                  },
+                  {
+                    "name": "date",
+                    "redacted": false,
+                    "value": "Wed, 02 Dec 2026 09:11:57 GMT"
+                  },
+                  {
+                    "name": "expires",
+                    "redacted": false,
+                    "value": "Wed, 02 Dec 2026 09:11:57 GMT"
+                  },
+                  {
+                    "name": "mime-version",
+                    "redacted": false,
+                    "value": "1.0"
+                  },
+                  {
+                    "name": "referrer-policy",
+                    "redacted": false,
+                    "value": "strict-origin-when-cross-origin"
+                  },
+                  {
+                    "name": "server",
+                    "redacted": false,
+                    "value": "AkamaiGHost"
+                  },
+                  {
+                    "name": "strict-transport-security",
+                    "redacted": false,
+                    "value": "max-age=31536000 ; includeSubDomains ; preload"
+                  }
+                ],
+                "state": "captured"
+              },
+              "kind": "network-content",
+              "phase": "response",
+              "sequence": 10,
+              "source_event_sequence": 7,
+              "step_index": 1,
+              "transaction_id": "request-2"
+            }
+          ],
+          "omissions": {
+            "by_kind": [],
+            "network_transaction_range": null,
+            "network_transactions": []
+          },
+          "retained": 10
+        },
+        "limitations": [
+          "Event sequence records provider receipt order; simultaneous browser causality is not inferred.",
+          "Network content is retained only when selected; Playwright response-body bytes are API results and are not guaranteed to match wire bytes.",
+          "Request bytes are limited to what Playwright exposes; not_exposed does not establish body absence or multipart file coverage.",
+          "Network content reads settle within 5 seconds each and the observer does not request bodies from unfinished responses.",
+          "Captured response-body bytes are the result of Playwright's Response.body() API. Playwright may satisfy that API with a credentialed follow-up load of the request URL when CDP has no body, so transaction and event links do not verify that retained bytes came from the original network transaction.",
+          "Playwright scenario events do not expose request initiator stacks; receipt order does not prove causality.",
+          "Storage values are hashed only after declared-secret redaction.",
+          "Some selected network content was unavailable; per-transaction content states retain the reason."
+        ],
+        "scenario": {
+          "action_count": 1,
+          "event_families": [],
+          "limits": {
+            "max_event_allocation_bytes": 4194304,
+            "max_events": 10000,
+            "max_network_body_allocation_bytes": 1048576,
+            "max_network_body_bytes": 65536,
+            "max_network_header_allocation_bytes": 1048576,
+            "max_network_metadata_allocation_bytes": 1048576,
+            "max_network_transactions": 1024,
+            "max_total_event_allocation_bytes": 16777216
+          },
+          "network_content": {
+            "header_values": true,
+            "request_body": false,
+            "response_body": true
+          },
+          "secret_references": [],
+          "start_origin": "https://www.hackerrank.com"
+        },
+        "steps": [
+          {
+            "action": "goto_start",
+            "after_url": {
+              "origin": "https://www.hackerrank.com",
+              "query_parameter_names": [],
+              "redacted": false,
+              "url": "https://www.hackerrank.com/test-v2/sample"
+            },
+            "artifacts": {
+              "accessibility": {
+                "state": "not_requested"
+              },
+              "dom": {
+                "state": "not_requested"
+              },
+              "history": {
+                "state": "not_requested"
+              },
+              "screenshot": {
+                "state": "not_requested"
+              },
+              "storage": {
+                "state": "not_requested"
+              },
+              "url": {
+                "state": "not_requested"
+              }
+            },
+            "before_url": {
+              "origin": null,
+              "query_parameter_names": [],
+              "redacted": false,
+              "url": "about:blank"
+            },
+            "completeness": {
+              "equality_eligible": true,
+              "missing_sections": [],
+              "status": "complete",
+              "truncated_sections": []
+            },
+            "elapsed_ms": 1351,
+            "error": null,
+            "event_sequence_end": 9,
+            "event_sequence_start": 1,
+            "status": "completed",
+            "step_id": "scenario_start",
+            "step_index": 0
+          },
+          {
+            "action": "wait_for_timeout",
+            "after_url": {
+              "origin": "https://www.hackerrank.com",
+              "query_parameter_names": [],
+              "redacted": false,
+              "url": "https://www.hackerrank.com/test-v2/sample"
+            },
+            "artifacts": {
+              "accessibility": {
+                "state": "not_requested"
+              },
+              "dom": {
+                "state": "not_requested"
+              },
+              "history": {
+                "state": "not_requested"
+              },
+              "screenshot": {
+                "state": "not_requested"
+              },
+              "storage": {
+                "state": "not_requested"
+              },
+              "url": {
+                "state": "captured",
+                "value": {
+                  "origin": "https://www.hackerrank.com",
+                  "query_parameter_names": [],
+                  "redacted": false,
+                  "url": "https://www.hackerrank.com/test-v2/sample"
+                }
+              }
+            },
+            "before_url": {
+              "origin": "https://www.hackerrank.com",
+              "query_parameter_names": [],
+              "redacted": false,
+              "url": "https://www.hackerrank.com/test-v2/sample"
+            },
+            "completeness": {
+              "equality_eligible": true,
+              "missing_sections": [],
+              "status": "complete",
+              "truncated_sections": []
+            },
+            "elapsed_ms": 4009,
+            "error": null,
+            "event_sequence_end": 10,
+            "event_sequence_start": 10,
+            "status": "completed",
+            "step_id": "settle",
+            "step_index": 1
+          }
+        ]
+      },
+      "operation": "capture_browser_scenario",
+      "parameters": {
+        "actions": [
+          {
+            "action": "wait_for_timeout",
+            "duration_ms": 4000,
+            "step_id": "settle"
+          }
+        ],
+        "browser": {
+          "executable_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+          "headless": true,
+          "mode": "launch"
+        },
+        "capture": {
+          "after_each_step": [],
+          "at_end": [
+            "url"
+          ],
+          "events": [],
+          "limits": {
+            "max_event_allocation_bytes": 4194304,
+            "max_events": 10000,
+            "max_network_body_allocation_bytes": 1048576,
+            "max_network_body_bytes": 65536,
+            "max_network_header_allocation_bytes": 1048576,
+            "max_network_metadata_allocation_bytes": 1048576,
+            "max_network_transactions": 1024,
+            "max_total_event_allocation_bytes": 16777216
+          },
+          "network": {
+            "header_values": true,
+            "request_body": false,
+            "response_body": true
+          }
+        },
+        "environment": {
+          "color_scheme": "light",
+          "locale": "en-US",
+          "reduced_motion": "reduce",
+          "service_workers": "block",
+          "timezone": "UTC",
+          "viewport": {
+            "device_scale_factor": 1,
+            "height": 720,
+            "width": 1280
+          }
+        },
+        "scenario_sha256": "199e177239a43a85be6c4c4496981ebfcf27f7e12988cc8f83a0fbad26c63f79",
+        "secrets": [],
+        "start_url": {
+          "query": [],
+          "url": "https://www.hackerrank.com/tests/sample"
+        },
+        "storage": {
+          "cookies": [],
+          "local_storage": [],
+          "session_storage": []
+        }
+      },
+      "predicate_type": "rea.browser-scenario-capture",
+      "provider": {
+        "id": "rea-playwright-browser-scenario",
+        "name": "REA Playwright browser scenario capture provider",
+        "version": "1"
+      },
+      "raw_result": null,
+      "relationship_coverage": null,
+      "subject": {
+        "identity": {
+          "kind": "unknown",
+          "reason": "not-observed"
+        },
+        "local_path": null,
+        "name": null
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "authority": "controlled-replay",
+      "evidence_id": "ev_3007e7691d2727d662d5df90de9b13bed3d6e4f5617d59a6afbc82c18de0c458",
+      "operation": "inspect_analysis_view"
+    },
+    {
+      "authority": "controlled-replay",
+      "evidence_id": "ev_8d495436739c8f20fd99300e9d2edcdef8bbaac6a3bc51287891f882bfcbb4da",
+      "operation": "capture_browser_scenario"
+    },
+    {
+      "authority": "controlled-replay",
+      "evidence_id": "ev_b208f9912738c8359891552fa090bb5f7dbb3ccbb54185a7e57ce0f98d198e1b",
+      "operation": "capture_browser_scenario"
+    },
+    {
+      "authority": "controlled-replay",
+      "evidence_id": "ev_d9b6cea5d2bb6e7d482635f7ffc9fc6c47ffcb1f22bdb06fdd70db4b45e0b75d",
+      "operation": "inspect_analysis_view"
+    },
+    {
+      "authority": "controlled-replay",
+      "evidence_id": "ev_fc2047b7cfd04da6ce7cc79e4aa651a1eea76314847e72ac2ef3e020fecf1df4",
+      "operation": "inspect_analysis_view"
+    },
+    {
+      "authority": "controlled-replay",
+      "evidence_id": "ev_fd6290ec3d319a17aa2cabe5514fd8d9227264480f09360a8da1bd90af54a47f",
+      "operation": "capture_browser_scenario"
+    }
+  ],
+  "unknowns": []
+}
