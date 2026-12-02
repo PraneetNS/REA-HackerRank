@@ -1,0 +1,1238 @@
+{
+  "capture_path": "C:\\Users\\savan\\.gemini\\antigravity\\brain\\c846f47c-f0c1-46a1-949e-06e673d5a9e8\\scratch\\chakra-ai-interviews.json",
+  "capture_sha256": "59d742a7c6c56aa4bd5e5dc6766d425dc3e416143f1c983f2e4160d3cb8c5457",
+  "capture_kind": "page-inspection",
+  "source_evidence_id": "ev_50d1b92d20f4a9020c9253685079ce8523a082e14101edc81714440b27b41842",
+  "capture_completeness": {
+    "status": "policy_filtered",
+    "conditions": [
+      "attach_limited",
+      "policy_filtered"
+    ],
+    "policy_filtered_sections": [
+      "accessibility",
+      "console_text",
+      "json_body_shapes",
+      "metadata",
+      "network_requests",
+      "resources",
+      "scripts",
+      "websocket_shapes",
+      "workers"
+    ],
+    "attach_limited_sections": [
+      "console_events",
+      "metadata",
+      "network_requests",
+      "websocket_connections",
+      "websocket_frames",
+      "workers"
+    ],
+    "truncated_sections": [],
+    "unavailable_sections": [],
+    "excluded": [
+      {
+        "section": "accessibility",
+        "reason": "not_approved",
+        "count": 279
+      },
+      {
+        "section": "console_text",
+        "reason": "not_approved",
+        "count": null
+      },
+      {
+        "section": "json_body_shapes",
+        "reason": "not_approved",
+        "count": null
+      },
+      {
+        "section": "metadata",
+        "reason": "disallowed_origin",
+        "count": 7
+      },
+      {
+        "section": "network_requests",
+        "reason": "disallowed_origin",
+        "count": 8
+      },
+      {
+        "section": "resources",
+        "reason": "disallowed_origin",
+        "count": 8
+      },
+      {
+        "section": "scripts",
+        "reason": "disallowed_origin",
+        "count": 5
+      },
+      {
+        "section": "scripts",
+        "reason": "unattributed_origin",
+        "count": 1
+      },
+      {
+        "section": "websocket_shapes",
+        "reason": "not_approved",
+        "count": null
+      },
+      {
+        "section": "workers",
+        "reason": "out_of_target_scope",
+        "count": 4
+      }
+    ],
+    "dropped_events": {
+      "scripts": 0,
+      "network_requests": 0,
+      "console_events": 0,
+      "websocket_connections": 0,
+      "websocket_frames": 0,
+      "webmcp_tools": 0,
+      "timeline_events": 0,
+      "total": 0
+    }
+  },
+  "output_directory": "D:\\REA\\hackerrank-analysis\\extracted\\chakra-ai-interviews",
+  "analysis_input": {
+    "input_path": "D:\\REA\\hackerrank-analysis\\extracted\\chakra-ai-interviews\\files",
+    "format": "directory"
+  },
+  "scripts": [
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_05d93e1d7fe3a6c61b80bdbb5742dff35603e08b67ce3c809e9a53c34a7800f9",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/V31O9Ok3wPJOZgDM-ZPi7/_buildManifest.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/V31O9Ok3wPJOZgDM-ZPi7/_buildManifest.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "8c66503819a3e298e222c25af67d7296e917d9c857ca36c48d86990af3f050fd",
+        "bytes": 5535,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_1910f27173bef86fd2c9903131f5212c2d280099ad6f278d31fee6573c4279f5",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/pages/interviewers/%5BinterviewId%5D/overview-3672e8736b20656a.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-2-17ba59b406312d8364ff65aa0aaf5a2508d7e90bee049a7b7f74607a217f4adf.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "89dcefa3b8fcfd5f4d0b1b815f1d7c1118fc46f2450b1ae64b60d9dafe6d4f69",
+        "bytes": 24038,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_1be46b06d78fbacf3df6dcc59049442b265f5fa8bd59518daefbdd4cb51f81a1",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/57714-be38192024ee68c5.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/57714-be38192024ee68c5.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "3475524cca3fc6a483d4977d9f70af8d107358ec26f76bfccb4b52486fe056b3",
+        "bytes": 39687,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_25f779e9c242cdc4162baa3ee48c250a1e53f19011c641e76651c50de94bd3af",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/36944-f321676ab7212f5a.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/36944-f321676ab7212f5a.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "4f2577d7a78d2941c5a1efb65048e3415d8ec2a90be4c8a420719bef4afd34d4",
+        "bytes": 154681,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_274f33ed674ce289461257a10fc063215cf22e0c568e9f61980266114b1e1cf4",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/28832-6f382a49adff3924.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/28832-6f382a49adff3924.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "d29f5ccc5fb0eec322d315a1f8f07760405a7a9862b644ea72fb34c5b16b0667",
+        "bytes": 122229,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_2837b97ea373eaa07ea5fa828a072766a16dcee61f1a45c435a3da0ccb67c66a",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/05c3166f-2eebe3ceaa5fd87c.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/05c3166f-2eebe3ceaa5fd87c.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "994ac7861c0c1ed4f0e82709b4d6b993ca28bafbe9db19c3466cdcdb9296b515",
+        "bytes": 756834,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_2a709511861bd82a64945ff687b701dcadf1180c9b13ce2b155050af93404c0c",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/60db774e-509f5130adb03fb0.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/60db774e-509f5130adb03fb0.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "6d1cc26559b396a1a12a25c262b773908414e709c1e3b10632dc2c71e975da89",
+        "bytes": 97859,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_2bcc3c62e6b6467ef4ded749b49667fd4e3089db33fde6177165589fcda876f1",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/6db77ab7-ed98598d7e292d7c.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/6db77ab7-ed98598d7e292d7c.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "fe883108754b8c791dccc4deff12be92899629149d2285c9331cb22c7b1d3855",
+        "bytes": 514628,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_2f4607c7df215d1af20207a0d5e576c8c85c36eeaccae329d298e3717db08982",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/77696-6f768bfd7b1fd778.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/77696-6f768bfd7b1fd778.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "fb9e3fcfa144fce3630a2c8ef45c5f520c20260d1673bd09f3fc4d582cee2900",
+        "bytes": 12064,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_370d13b5f7d3bf6e70986109109658afcd0c868b72ea1851e47e532d017bfe8c",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/8923-bc8e5d71da86e93f.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/8923-bc8e5d71da86e93f.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "435bc87a796ad208ff677ec663f037bf96982582218ee79f641f69a002fb2635",
+        "bytes": 267154,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_4507d29f5fcbef3289c3e34711dece987cf78ecb6b987ca7fc130c8e4718b5b9",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/af816167-d5fc5e28d0bf17d5.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/af816167-d5fc5e28d0bf17d5.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "a2773df6f1443175cc4a48735afdb9f9e1d9d83423c48db24344fd8b40acda36",
+        "bytes": 69547,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_457d5c1155b26ccdb3cf184cd982167ee517f71b9afacbaf9f9d33777ac3bb22",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/pages/_app-d55f336f4c9bd7b8.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/pages/_app-d55f336f4c9bd7b8.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "5c6ea100271c44656c92c46c2072a5033e023ec4f5958f60d5fd2ac3cbc39d01",
+        "bytes": 1693414,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_479f5f03c92cb8cb06d79643d4ac5591817cdbb84cef21e13855eee66f229bb3",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/34662-e253255e52eb00a3.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/34662-e253255e52eb00a3.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "c54008f64574d8813af00dc9d8d6ddc773b078f68f8c95e113389cab4e830769",
+        "bytes": 11923,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_5309b22020609244e2249533df41bd681085fd6ada27e8789a847dd61b1979ee",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/73991-a3b96995e0c1a35b.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/73991-a3b96995e0c1a35b.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "2c7fae50c67fa2dfc164a37c610292003f19489a51ad00302fba71f8985351dd",
+        "bytes": 12502,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_5753278051b18d99c77a9480dcaf9daa86bb7ad9d9cd8f431e10f8e5b0c491b5",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/21071-b23b9b5fbfb554e2.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/21071-b23b9b5fbfb554e2.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "94030affbc19057010b6b4ab98bd69183dd451cff29c8a0c4d1f9b37ee90f44f",
+        "bytes": 15882,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_58cb7af18c128fc2c9a4adecadc62771ae546f64c9efa92730126e70944c91eb",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/48230-002b461a34429541.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/48230-002b461a34429541.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "4b775bd0ba728edd9da6038c4a2483440fcf7a9b742a04b68ff2fbedaa880bf5",
+        "bytes": 6294,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_5a545780ecfe632b03f9337c960dd85ecb7090e933191021b70009dd48d815fc",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/63371-7ede7360e90601b3.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/63371-7ede7360e90601b3.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "879c7406ac06aeab91e12fa7e78b9ac742ce5d16cb7085f3aefd6c6bafdc0b0b",
+        "bytes": 300551,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_616f21106ba63f7abf3623dd0403e6c91011472d8b214270eb921e8824b97255",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/12950-0af14384df54912a.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/12950-0af14384df54912a.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "3d9b4e214b2ee49a1da6b94dc14b9131d93d575894503623165a03226d2c5627",
+        "bytes": 204455,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_62cdaf649cb00cb62d8dd9e8cd45e22fc3e7440a2ea100a36c80b945e12745d7",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/78006-84b72a250754fb29.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/78006-84b72a250754fb29.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "1efb26f1d25bf7db535c2d4074882e1d5b2418a85784f082afa703fc3629dce0",
+        "bytes": 258869,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_664809c50e724cac77cc47571f35d23a1f7563af0e907ce836d47d1f17b1488c",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/main-f66a5d0ac3a4d07a.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/main-f66a5d0ac3a4d07a.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "9b9e0c5d240fb3dee979668c6420ae9093394b737d7e5d4900da54efc1c541c3",
+        "bytes": 140167,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_6704a05ba6cdbe6e8c0ee4563b12c7a25e761812babfc5a3da8053227882344e",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/66830-5e663308fec7a4cd.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/66830-5e663308fec7a4cd.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "bfea0f90ad50c3fdb01d47b372e3e9a6101e451c9add7dde16592d3b55d9e50b",
+        "bytes": 53200,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_78e7ca78340774b66b558ccda55b03d066478e930a735c5f2c28ca583780544b",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/pages/interviewers/%5BinterviewId%5D/invite-a69de92873f1b1c0.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-22-7c872abcf50afc0aa61285f953dd665edb71f030030cbd920e88a89829b26743.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "d91875b70791a452b0651f7f249440c659b0c021b13e71b54ffa57161c8bb758",
+        "bytes": 2616,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_9233121719d89f6eef975b2064607e3a71bf92815717d120616ab2652c7d9a5d",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/3875-e42c3be1a66d1f3e.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/3875-e42c3be1a66d1f3e.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "97a810f007918df17b02c2361662cc851082a80b3a0385bbfc28a8461d703e7a",
+        "bytes": 167191,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_98a4c25c3404778af91e0acc29ecace84c34e3d5d4918c6d470a37b14c7b8209",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/54587-014df872791eed2f.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/54587-014df872791eed2f.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "77f18440a818e4ac22e786bd53906bbbe0c0dc5c99225ef8e89a51ce8473d83f",
+        "bytes": 10854,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_9c1723ce0fb660319d96ea4231187be4cdfa55466cda8426b223d9ad30c9f1c1",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/V31O9Ok3wPJOZgDM-ZPi7/_ssgManifest.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/V31O9Ok3wPJOZgDM-ZPi7/_ssgManifest.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "6f5b4aa00d2f8d6aed9935b471806bf7acef464d0c1d390260e5fe27f800c67e",
+        "bytes": 77,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_9c53790810853119af703d4453f4f16aca67c0b7e2ada5a5d7262295f7e3c552",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/pages/interviewers/%5BinterviewId%5D/candidates-c01e22acc107b5e6.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-26-ccbd0cfe53cefdb810033f96c2df2f0e6cd4e1ffcd024c1c84abcafbe6786f74.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "d81b938cb5ef6c936c5906ca81e0019856c552cdb7744d548935d751b0949b88",
+        "bytes": 69639,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_9fd09317529197d91dd1bfce5150420cfb9acef0f60b3220a564b14babd9d889",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/353e0d61-17e2432327698273.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/353e0d61-17e2432327698273.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "92f2b0b852fe468d3a0aaec75578d02419d63c8d7ac9f9962965b441942bc3a2",
+        "bytes": 232972,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_a02614ebd8fe57ca9ffabe72f6ff56cecde310645d9f29c7933111d35add0bf2",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/pages/library-8f36974ff6804eba.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/pages/library-8f36974ff6804eba.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "1200f5bac0d1e0318e946d4801dea0ffac0c08e2dcf57efbb427499e0545ba4d",
+        "bytes": 64635,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_a1075e1fba0037c23f165279db10401418a959be61fee9323b5f7e89209e2b8b",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/pages/interviewers-ccce548dc4eebee1.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/pages/interviewers-ccce548dc4eebee1.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "ad37203154e2c4080c950ae727c3e83a5c7949e677e1ca6e031682a51d8fa102",
+        "bytes": 1256,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_a196dda8b90efde477cbc745e27c38ee97f3efe192e673b060e15d2e0c4b8139",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/framework-fbd0acc8a588f652.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/framework-fbd0acc8a588f652.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "c9671dcf23dcdcbc29b6612e044f63a8cf6f157e1f8a6bb0f97607e9ed93d0b6",
+        "bytes": 189788,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_a68083339fc7a3de8b06688ca73ac16bc5e053df4006a9f8a34cdfb3acbba567",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/webpack-32ac52aada9181ee.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/webpack-32ac52aada9181ee.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "d14b9e879444b189eec0bc08ce3485e0849d1f1fdc187e480dd55f2c5ae3f7ee",
+        "bytes": 51755,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_ab76c818b5cf7460db137f926f32358d756e273cb16a19e0c602f2672a7d54dc",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/8078-58d348bafc35b6b2.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/8078-58d348bafc35b6b2.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "a2cf5fa9fdbc22e49bf92309a4fea4ecd5754f3371d8feb14348735ef2fe4e8e",
+        "bytes": 120007,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_ad1cd92baaec9a503c989e20e6f6e9c8ed72470ee9be5966a2fdbfb21bbb83b1",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.hackerrank.com/ai-interviews",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-33-4bf4f7d05b2e82dade4bdad1975cf7ea81709ed6e44d499362c881ccd818a39e.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "3e1adffd745f028c4572ed32baeaefa3e7fc83f33cce417f9b589e82ae1614e5",
+        "bytes": 205,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_b43df8eeedb64dc25168e8a2bebde1db8de9709f76c8ab43ae863b8b7b04b053",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/27165-b081777b48e065b3.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/27165-b081777b48e065b3.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "8ea8979448ff1863ad8bde1d8663b8827018929e2eabbdbf9a1b24e81d2fd174",
+        "bytes": 48167,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_b5b62116cab551fd9c856b0c70356414acbb5a10cf6080dd0b13a439ead3c3b1",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/75670-d14ad82a5a2cf855.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/75670-d14ad82a5a2cf855.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "3c7e31d67d9f8d07b4ef781b719ee1ac5f48ebdb553087fe98b00087818f40a3",
+        "bytes": 10467,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_b82ef78454a81ddbc64dbcfdd4472c9036804e666e48a2d2a5acfccc28e66022",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/87784-35fb794bc49077c6.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/87784-35fb794bc49077c6.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "c305065015f7809efb7c7e636ffd4804b8c7ba438ab32eedf5f62689396e5a8d",
+        "bytes": 516809,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_bb6deef62c0a27376ec799a779d7cc3b2fe7e22f70701658b1f7270be3d7cbcd",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/96862-0bbd6e8f7785b31e.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/96862-0bbd6e8f7785b31e.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "e93dabde7049d05f04aec05f3ab148079bbdecd15f9bef9d379674f712ea92ae",
+        "bytes": 39924,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_bbc4a868885af59194e6d30b1eb0216853fab1d8edabc759e7df04eab435969e",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/36496-2e55d099d8ac93aa.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/36496-2e55d099d8ac93aa.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "fb6891ad330daa78909d8e64be4c0d65978488d096bdcd369b5e29fafd27a3d1",
+        "bytes": 23128,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_bbe625127043b4701e137b0d4f2c14147257ebd16fdeaa0b67e60c08c568e4dd",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/pages/index-5c9a90c789cc30f7.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/pages/index-5c9a90c789cc30f7.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "1cbdbbcf51cbb2d807d15dc2b98842f12eac45c395e7f2b691e19342e014a002",
+        "bytes": 1313,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_bc898ac6b1789b98bae6c81b54ce3a71ec65f1b02848dbcd61fbdd3821b2bcc3",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/4ecee8c4-18c02a4262287c7f.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/4ecee8c4-18c02a4262287c7f.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "b1acbafa23a8635c7e03429eca06d45fe56af8ab9921897356a12a1f7739936e",
+        "bytes": 165947,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_be022231dd79a5ddcc1beeacf2de0c995609e7bb5ca2f08eed2f87f0e047b2b2",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/9210-da4de205e6a6304a.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/9210-da4de205e6a6304a.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "5b4b307127de7e0e4c225b36b2aab9f24e516c2c2037dfa19bbcd1c8107ce79a",
+        "bytes": 22036,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_c337bdf36a084438eae69ad9c121e77fc1245a24d98d1c96ea5ae70459309fd7",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/43472-119083f5147254d3.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/43472-119083f5147254d3.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "5cd36e3feb1476ccccd06265b21b13aa5e5c59b205dff5359664975925a43329",
+        "bytes": 6265,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_c70661e931a472797df93719621edf9896e8d7f8bdfd73563faeef165b8fc518",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.hackerrank.com/ai-interviews",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-43-f078e84063575a430bb1ad93e9bcc4f4b0154ce3e84f21ab9b8842ce875a22be.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "b4403830e3ea718eb93f159cff2bb0298710fe51cf22422fbdecacdfcc0cf113",
+        "bytes": 81239,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_c8c6ff19c1f63a5dca903b85450b0891002d95189ba42501fb99f0d7eef56454",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/77563-248c838264a093dd.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/77563-248c838264a093dd.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "879f487bddc2e99884192a4ca4fc9617d812225c25b5462405447cff02370f03",
+        "bytes": 80288,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_c9c18886b43b2eca7eebacfd88d16f29c8b14d0387d8c9e28b1e1ab78d82b16b",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/44137-14438e73701a5d0c.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/44137-14438e73701a5d0c.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "c4e1a445304a194adba60a69e4703d098a0ba12c0b32536cd15fd164c16e7e21",
+        "bytes": 11199,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_d3a9ae8e92cd16ee2f770247c76d88256d159d21b1d32a8f688fdeb8caa0930f",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/24000-c6211173053c3fc1.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/24000-c6211173053c3fc1.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "1a82f1964f5f4045869f39af94cf424b470a394fdb3c0bfd92895ac3ac236044",
+        "bytes": 24574,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_d61562c8681a9212b567a723434ba10a17da528238bf98a0a2e3cf36e4dfbe84",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/4734-801116c393e0c52f.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/4734-801116c393e0c52f.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "3839f32e20cccddf5dcea75b62bac39b0e2f682c87429ade51b563c872be1417",
+        "bytes": 40236,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_d86ff9f1c23d00c0161c184e49f3f207a264052328bfb19caa68e9b8930ecd86",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.hackerrank.com/ai-interviews",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-48-fa295d43a469db1e70931fd86553e32a2571e28e1fbbb4df80ab667c0fc1e30b.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "2264c3ee4299f1a2dce17b5afcd7a82ac45129b39f4c6834cb7c8b6f4ee2da93",
+        "bytes": 2765,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_e3809a98ee162e6311a7e2725504cadaa7bb418e4ae2f6b4a3614c197fb15b98",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/12237-c5f4c44ed1396bbf.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/12237-c5f4c44ed1396bbf.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "6c608c12ce9228ecf18fccc48991ffccd3e8591b3b7ca3bbe72da574575c9fa2",
+        "bytes": 316538,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_f51534adc884433f1f44cdb60334348339f194b83c36f9e7887755123a6eb113",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/1693b151-e5c4a2ba3641b7c6.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/1693b151-e5c4a2ba3641b7c6.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "964e25b2f9382957b9b9c214ee67842c96f91b0c1ab5808351b9f66d1010bad1",
+        "bytes": 251155,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_f65ae9a2efd5e34255217b953efb7af1e8e57f4135b0eaa9db66affb14cf8c50",
+        "frame_id": "68AEE5E3251BFB07008A50BC0235E8C2",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/ai-interviews/_next/static/chunks/bbce1c15-2769833266130851.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/ai-interviews/_next/static/chunks/bbce1c15-2769833266130851.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "2c7702c03d0e4e1794afe60cbb39a1476077b487b04bcffa62fe54771a60e3c6",
+        "bytes": 106540,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    }
+  ],
+  "limitations": [
+    "Observation starts when REA attaches; prior network and console activity is unavailable.",
+    "Worker targets are a final inventory snapshot, not worker-session observation. Their attached flag describes any debugging client; this page-session collector does not observe worker network, console, or script events, and short-lived workers may be absent from the snapshot.",
+    "Raw network headers, bodies, cookies, storage values, console objects, and WebSocket payloads are never retained; explicitly requested primitive console text is retained verbatim, while payload captures retain value-free shapes.",
+    "Source maps are reported only as declarative URLs and are not fetched.",
+    "URL-less scripts and console events without an allowed source URL are excluded because their origin cannot be proven.",
+    "CDP discovery could not establish the target's debugger attachment state.",
+    "Only script bytes retained in this capture are exported. Sources are not refetched or executed, and a response or Debugger source does not prove execution.",
+    "Ordinary unambiguous URL paths preserve relative module layouts by origin, including case-distinct spellings. Query variants, exact path collisions, file/directory prefixes, inline sources, and unrepresentable paths are isolated. A case-distinct pair is isolated only when the destination filesystem cannot store both spellings; the record names that pair. Browser module relationships of isolated paths remain unknown.",
+    "Local JavaScript analysis does not implement browser import maps, root-relative URL resolution, remote URL loading, or browser runtime behavior. It may strip import queries and fragments; isolated variants are not canonical targets.",
+    "Source-map declarations are retained as metadata. No source maps or missing dependencies are fetched or reconstructed.",
+    "Scenario response bytes preserve the output of Playwright's Response.body() API; any source-body provenance caveat from the capture is retained in this manifest. Debugger sources are the exposed text encoded as UTF-8. Redacted bytes are exported exactly as retained, and may no longer parse as JavaScript."
+  ]
+}

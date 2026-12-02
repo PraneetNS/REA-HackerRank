@@ -1,0 +1,2442 @@
+{
+  "capture_path": "C:\\Users\\savan\\.gemini\\antigravity\\brain\\c846f47c-f0c1-46a1-949e-06e673d5a9e8\\scratch\\work-dashboard.json",
+  "capture_sha256": "040b989bae1cd198407325b72f21db8a70dbd12d32011834a0f32edf2a8f6ded",
+  "capture_kind": "page-inspection",
+  "source_evidence_id": "ev_5693130bd3e822c5e0c357bd6cb27bd2a3090467407ea75a84404f992aa4feda",
+  "capture_completeness": {
+    "status": "policy_filtered",
+    "conditions": [
+      "attach_limited",
+      "policy_filtered"
+    ],
+    "policy_filtered_sections": [
+      "accessibility",
+      "console_text",
+      "json_body_shapes",
+      "metadata",
+      "resources",
+      "scripts",
+      "websocket_shapes",
+      "workers"
+    ],
+    "attach_limited_sections": [
+      "console_events",
+      "metadata",
+      "network_requests",
+      "websocket_connections",
+      "websocket_frames",
+      "workers"
+    ],
+    "truncated_sections": [],
+    "unavailable_sections": [],
+    "excluded": [
+      {
+        "section": "accessibility",
+        "reason": "not_approved",
+        "count": 266
+      },
+      {
+        "section": "console_text",
+        "reason": "not_approved",
+        "count": null
+      },
+      {
+        "section": "json_body_shapes",
+        "reason": "not_approved",
+        "count": null
+      },
+      {
+        "section": "metadata",
+        "reason": "disallowed_origin",
+        "count": 22
+      },
+      {
+        "section": "resources",
+        "reason": "disallowed_origin",
+        "count": 25
+      },
+      {
+        "section": "scripts",
+        "reason": "disallowed_origin",
+        "count": 13
+      },
+      {
+        "section": "scripts",
+        "reason": "unattributed_origin",
+        "count": 24
+      },
+      {
+        "section": "websocket_shapes",
+        "reason": "not_approved",
+        "count": null
+      },
+      {
+        "section": "workers",
+        "reason": "out_of_target_scope",
+        "count": 4
+      }
+    ],
+    "dropped_events": {
+      "scripts": 0,
+      "network_requests": 0,
+      "console_events": 0,
+      "websocket_connections": 0,
+      "websocket_frames": 0,
+      "webmcp_tools": 0,
+      "timeline_events": 0,
+      "total": 0
+    }
+  },
+  "output_directory": "D:\\REA\\hackerrank-analysis\\extracted\\work-dashboard",
+  "analysis_input": {
+    "input_path": "D:\\REA\\hackerrank-analysis\\extracted\\work-dashboard\\files",
+    "format": "directory"
+  },
+  "scripts": [
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_01f5480eb38ecea53a9b10ab2fb82ec30c195f69ed47de5ae76bbd71cd706957",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/hackerrank_r_insights_my_custom_dashboards.7cb116e33e.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/hackerrank_r_insights_my_custom_dashboards.7cb116e33e.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "3f5dc39db451e10d1ebb7109a7e72a77ad3bf4651f777583bf1500af140faee0",
+        "bytes": 9604,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_02630cb38e6f02e9ac1d10ff1c64971140f351fe44fcc912ac2f35c055c0455b",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/7437.8199da617c.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/7437.8199da617c.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "dca7e366c42e7fc8981a63d39acca6fe4900e3fa496d285611a142fc2161b8f9",
+        "bytes": 173305,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_04024e87cdb38b0db89c68101487d74a0dde3a31e687a3d62258d0b997eaba8e",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/167.dbfcc3af6f.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/167.dbfcc3af6f.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "12424c490d1d9b79abaa4bcfa695f22fa260a79d9fbb2232189c3b3a8b0154ff",
+        "bytes": 8328,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_08044f598aa6636f30e99f44d89aed43006102b7417a0c171e91423ce25a6990",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/7384.4b687ea90f.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/7384.4b687ea90f.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "4c86c47d2d0fb2a993b2a9efd9103999c6fbed3daff731e7cf10e1718765f286",
+        "bytes": 37758,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_0a0176e85d2c67dedd12a7d445f7eff9321e55845761782bf557cb399c39a925",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/3673.2a525cb604.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/3673.2a525cb604.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "cead7483f12029b2db568daa493f4fe9f699b054043d1b8e11739647daef5ad2",
+        "bytes": 25289,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_0add29c095fecb36c6275e38d8912a1dc8937d55463b994c20ca0064e670dee0",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.hackerrank.com/work/home?message=QWN0aXZhdGlvbiBzdWNjZXNzZnVsLg==",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-6-83cad695351a70cc406d964425ce93ea2ea790e39427a304a357dab751ef1667.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "ae5e472b071d4d8dcb63a34dd4f1f8620431d9c3f8419afdb0231fe24787d8e9",
+        "bytes": 913,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_0ae9bc1fd689521e2c223ecbe098be3b4d03e8084f6f43ac2edfac420e9c8445",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/lib-react.ecbe6eea80.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/lib-react.ecbe6eea80.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "71c5cbfbd6812809acc666dc5cb641102866f5d44f2dbbeb8f5ae8e9c4085a93",
+        "bytes": 148361,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_0d93d18ceeafa1d6cc8a2493c9935176161f535f4668b5dd97b923b27b16afea",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.hackerrank.com/work/home?message=QWN0aXZhdGlvbiBzdWNjZXNzZnVsLg==",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-8-07cbd173963f6422fd48a6894e1c3876da543bb2e3ca92cc3b7c97c15f576bbb.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "f9f6a95af86254204b79b9fb4c86ea4387bfc635e221c4b2fff87541f052fd98",
+        "bytes": 1210,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_0fcf1f5245b499ce434c6476b304afac252e0c387d96374bd2d1c2789c98bc78",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.hackerrank.com/work/home?message=QWN0aXZhdGlvbiBzdWNjZXNzZnVsLg==",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-9-bda33236bef116219b6021ed72857da327769a4ba6e9ae9295406c96accd2774.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "904e17006061e005c5fc64600c4f6a2df7a1f7d75cd49ac3ef798371b2a80996",
+        "bytes": 320,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_100552dc314c619a2a560fe75dcddbd4b37ccb640e46119f3d24a305eac3fefe",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/6826.3b3736ec86.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/6826.3b3736ec86.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "f98a45c84f6c7a56925013191e25a8727be228b63a34580cde010842df5a2d62",
+        "bytes": 28140,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_122605d587623414ac0184268e7541be04284504441c8848cda41c9ce89b3021",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/9003.ef8e5aaafd.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/9003.ef8e5aaafd.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "d89c016a3acd7fac8536d8116bb6e031566933d4c9ae398615332a2a702a9a60",
+        "bytes": 7344,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_125badebd7d30fb0e002b6cdd7cdb3e817ffa8c80c7abf692158d34461d383e5",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/9113.afc301c609.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/9113.afc301c609.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "d904fb54931f5ccfc72ffa521e330db05340770cbd65f53219ac969f14005a39",
+        "bytes": 392867,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_147b919b90084e6c79ad5fa63a2c171a5b5755226e7b29008429ab4c7969ca02",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/pubsub_util.7d730d8c8e.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/pubsub_util.7d730d8c8e.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "f249a68e259901657e6f9b98ef192a149e1ecee59416b182eaf035ab9cb84b8c",
+        "bytes": 1054,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_19146a0e0ee131252e3ffb25e828e1b8edfa386cf7e8a82fdd25adfc09a64e72",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/1432.1f26aa0016.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/1432.1f26aa0016.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "151496f6890d5e69cb99f1667a0e68f2e7ce7af5f9df41ad1280bf02b8339057",
+        "bytes": 272674,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_1a3022e50f7005248f4672695b41d80a9893d62dd9e86535a1a1b9f1392dc24d",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.hackerrank.com/work/home?message=QWN0aXZhdGlvbiBzdWNjZXNzZnVsLg==",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-15-abe77191833b55832d71ba603a83bf8d0cef53cd4243e84509ca488cdd2652ad.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "97def4d77cee375b475ceeedd1318ce0420e41c2b7e324af75f311604bc5d48c",
+        "bytes": 287,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_1bfe491a4f13c07f7c55fcb81ea87f2c081c8963286bd506f29392e08919b8a3",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.hackerrank.com/work/home?message=QWN0aXZhdGlvbiBzdWNjZXNzZnVsLg==",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-16-910455e547c3791368f5bc3d67f9c38c10454a580a027ad9616a73d2f007808a.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "0b216471b50f48a3cf46bca069b95418c6598acafb27f00847b265c3cf4cb8cf",
+        "bytes": 102,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_1c417c62b150397ff3a7a735a24dd60be118d56dca579e0acab7270cb5b993c2",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/9729.7974d2c197.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/9729.7974d2c197.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "daf8da25899ef73bc64ad97eac8632bcae8410b674891b50e5e38fdde7dc08d0",
+        "bytes": 10196,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_2047150437256bc3c98d9573b6007919420ce151715f31e1dba66011495c3959",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.hackerrank.com/work/home?message=QWN0aXZhdGlvbiBzdWNjZXNzZnVsLg==",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-18-7c08e595f4d2b81b261857aa32c9a09fb65ee592c13880d65a774d2abddf0954.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "933f628a084d2fce4e8dd1688747a8ba4299264e1355b93d74de52439178e1a4",
+        "bytes": 354,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_21e2711fd51be482b326b043a59a5ce199d19daf080665e7f1cc31ec784b05d6",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/9114.8db6c4fa66.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/9114.8db6c4fa66.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "2a9949ed914c7f6c86eba0cdc89a0754838145bc7c709d2fe1020c6e956c0c38",
+        "bytes": 14601,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_2265253ba6774b573c1f93f188439be3fe3f0ae09ce14db7885ef1bee0320f59",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/441.3c677de649.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/441.3c677de649.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "24e59587a0edf65c3644c4a84e6ae63dcc5be1f1d6ddbdfa34f86609846ad67b",
+        "bytes": 31721,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_23a9cc1bf0779f7b2b0c63202e60b8b7d3f0c169cfd42f33ba11bb14ff4088f5",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/6911.f00a7cdf33.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/6911.f00a7cdf33.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "f3447df6a754a46432409385bece54e3a44f6310aa5657390b32e274d11d7df5",
+        "bytes": 790299,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_23f79305fdf0d6dec286830b5c78a567700c1ba9e3172b1e743e9520d2cda8a1",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.hackerrank.com/work/home?message=QWN0aXZhdGlvbiBzdWNjZXNzZnVsLg==",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-22-e49552470e3df613f306ebf5281c60b2b460435a5fe3de6af1af546d73e694a3.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "3a710e6ddc9350fd6875a49ad42cd825f9264d8944c14eeebea573e0bbb17829",
+        "bytes": 136,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_263339374998483f1918abc3616bc532ee16da76a7854107822291ca9c6f866f",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.hackerrank.com/work/home?message=QWN0aXZhdGlvbiBzdWNjZXNzZnVsLg==",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-23-a8467f3d3f979cbcf24a6e3f3999ec56847f791f476305652f4fd9aca03c0b73.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "cf6ee4361ccd1f35a0e4b4141977d9f3f61cae4f8315a431f7c320b1d3043dd7",
+        "bytes": 81369,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_2cb9007eaff2e4858eac55def089ea572c2e9ce45403f5c887022a26795d1b0f",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/6360.b2af9109b2.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/6360.b2af9109b2.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "4d5807003c5ac6a348554c10f8f8d7687cb25870cab7497e118515a703699cc1",
+        "bytes": 20948,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_31007e30f4523d407afcbcf00db4ee3e6c46b2539a0491112663c39ed5db6060",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/4877.ffc5c9781a.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/4877.ffc5c9781a.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "f2f9b1b113fac465263297ff9c06488c22f7404a7134cb746688bddcb28eeb90",
+        "bytes": 25085,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_31335536a5b8047781f6443f3d1c4cde928a94041dee3bf18f809e5fab118153",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.hackerrank.com/work/home?message=QWN0aXZhdGlvbiBzdWNjZXNzZnVsLg==",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-26-f9e82cee9ee2b75dd6f343f55e16c2685250d0313ea3b1f5fee46818a243811f.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "5fcaf69a8cf45d207df00181ca60c77109e72ad9de129348c3a055737b7fea74",
+        "bytes": 4121,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_31eb31818f20a70fce388a86d1b7b3eaf835b3ed3494d87389c647df655dccc3",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/5721.f4fb7d7ca4.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/5721.f4fb7d7ca4.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "252e2fe85f8b7e793afb9aef4b2ea24f671ca5559d76e7667694062b5ed0cc98",
+        "bytes": 25074,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_350ea2cb445d0ccf591ba53163cdd884251c435e4065d5d974b2e756d540baf0",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/593.c5b11bafc0.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/593.c5b11bafc0.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "e77d074e26748e2755897ad01583da9601141b55f865b55b540009174dc0a76d",
+        "bytes": 13311,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_3a6f48f949c3659e9cd1e2478d000f2392abfc63dbe2195c402498684d08ec10",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/6541.71819a754a.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/6541.71819a754a.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "6e1c9cf7cdd62f6c82608f0f2168b9ba9c153419fb5478714ceee49a726fcc52",
+        "bytes": 167613,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_3cd79e9aacef586db39da5ee313cad9960924e1f834f022906d64d7ffbbf59dd",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/6567.8389cbeef3.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/6567.8389cbeef3.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "3cadb9e4772ffbb1fbd85371574d38e9cb80518f6da1d39c7e6daed248e1e61c",
+        "bytes": 15848,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_400da0f1b1173da6ef84a4a6285b656bc8c1c510a021c2ea47ee74f96f11411c",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/4515.5e2f6d7dc1.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/4515.5e2f6d7dc1.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "ec24f77fc7e810e4a18f9e7b60d0a71c97aa8737991c6b0cbbf23119f0221b9c",
+        "bytes": 5283,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_42e380ecca0fa23b1b3ec7a3a764206bc2f4dc773f7aee02b64328d12025c13e",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/903.36ffa1014c.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/903.36ffa1014c.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "3304496b25c93a653da7d2fd57e2611e3241e46bce88f287f5ca45dd0edadc30",
+        "bytes": 64460,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_44ea23e071c318965eef2b2f603aca5db2cb75827e17253ef40bb1605e63ad99",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/5515.c5a1ec4937.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/5515.c5a1ec4937.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "347202878a82ea5eceb39ba28aae4e120ce84097feb4bbfedf1e8c67f78a70d4",
+        "bytes": 175260,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_488c9474d84a9bf00509f42aad17413458762683d45886f1c39a0156ec65b59f",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/1738.a03c755007.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/1738.a03c755007.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "24054eb35ee042897804492b9168cf2a4910f729f8d6d02500db9f03d61057f6",
+        "bytes": 124526,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_490c02a327bb02105805c6ce488c2322f90ba4cfa9a7d15846a4e49bf6e057be",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/1995.2a1173625d.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/1995.2a1173625d.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "e46b5e2c871d694925f27238a59011ff4291748d183a6d6745d8f964cd8637d1",
+        "bytes": 20116,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_4c52f5f7edcb95d2c528d988bf97d27cfd328f29439b6c06bcd2f6e364df87f7",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/hackerrank_r_work_i18n.16ccfa45c2.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/hackerrank_r_work_i18n.16ccfa45c2.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "fc9066aec79bfca51154688d5160dc2c71e90121d202678e3ccc4498221214ff",
+        "bytes": 803,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_4f03d7166041dc40f368c4672bd48ec6bccfe795eae6c11e847f43e4b3c0cf57",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/8207.c291efa22b.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/8207.c291efa22b.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "af9a181daa63ca44265789ef4678b14b6e7d8fee18282c1fb24c990241b72683",
+        "bytes": 12129,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_4f3aafb89311b5113e01fb319eb978909d5a092bcef8cbdab998cd5ffbeadf5c",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/906.1333c279e4.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/906.1333c279e4.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "8c852c69ee8ba18608642b4b888a6069255e44934f52a9cb7181bc9aeb8284f3",
+        "bytes": 8759,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_4fad63945808a885c9bbc2af66740764f5fea9b8a0d8afc0da6aecc23ac435dc",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/9663.fe1ebd7236.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/9663.fe1ebd7236.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "8afb4135a6613b2ce711069abf7c0e4978e5eb02e5923bd44f1da0e06753aa4a",
+        "bytes": 15829,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_50dfb9621ef2380b23d997b3f4bcf118c4d836f7e67661110e5cfad0b2c22e63",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/hackerrank_r_client.1c6ee78b58.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/hackerrank_r_client.1c6ee78b58.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "7cca5b92c1cdef7b573f7fd55cf5d0cc9e7b286622e0776264775e1e3bba15af",
+        "bytes": 32329,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_526ee729109a67037ecf63675434956d0969011e45891b94990c61c082b93026",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/9159.d0bda3d46c.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/9159.d0bda3d46c.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "082146a65a060c6c08154261d7a9d4f2e335d01f3854c0b2ad87a046e3ca2634",
+        "bytes": 30910,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_56c2c07734f7f7110e9ce55b919adc980f7c1b11472ceab3039b54b6c4462655",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/3540.d10b1c4390.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/3540.d10b1c4390.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "186d5552840c905dd4cc4cbe685394ed99041376ea901318a981d2841cd6a8dc",
+        "bytes": 22815,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_57fa102094080766b425bcc08242104e05af1ab2d8ede9d00512286a84a9dfd8",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/7432.346c52df86.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/7432.346c52df86.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "5ab4b27d4260c9e22bf6fd7dc803876d57badbdee4c9b4a1640c15585f5ba4db",
+        "bytes": 390536,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_5a6209e8e8a9efcce7af2cc8a52a49e4dc13c0eb1cc4bd2e672adedc727621c5",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/8264.338b751cf2.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/8264.338b751cf2.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "1126b9a40e723501590f7d9174c351fb765d57994ed45b7c31fff20c91ecdebb",
+        "bytes": 16305,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_5d9fbc8100f2b76ac8982dea8808c20bc39f6dfc0c7aa7807da38787ce63aabc",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/6161.841522b2a6.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/6161.841522b2a6.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "58b35d2e6a908fb4088394d2946edb3556aad242eeea33838db982fe4918c9fd",
+        "bytes": 24507,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_64a448a87b46b5bbebd5d67d8b560fd2cfc992407947fdc5b0af9df861ed06de",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/9927.af1336f882.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/9927.af1336f882.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "d3cd393b618c6aa445cbef7dafd8cd9a7be223cd83333556ebce8023f7a3bd17",
+        "bytes": 19874,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_65c25cde1634cc6d1379a48602878699e5d1935e656d42a8910556f1e5008fc5",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/3023.6cf7307fa7.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/3023.6cf7307fa7.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "6eb2844a8442ab46325a14f21a9c05a05c68bea295a68b7b97b0d6a118efab60",
+        "bytes": 23250,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_6847bc863206b8538f303fcdb31a9646d821d882ab2d01e159b0d50b1dfb9603",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.hackerrank.com/work/home?message=QWN0aXZhdGlvbiBzdWNjZXNzZnVsLg==",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-48-fede954c9f9f5872fab124162f69ad66cbdcfd9bec7cf6bbb44a3fd3e8958771.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "0de7a49f6d21fbef846aba4bd271502d7ec9489bfbb3fd96f5ff7cf19140875e",
+        "bytes": 8,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_69825da7ca96cbe0f2811fa60beee1f9e1ec55b5d9ff0a06900f3ea4194dd10d",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/5583.9895b1165d.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/5583.9895b1165d.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "8dcb5c26a96f0f35921146cd7d1f8f97757901128f7fb78994d711e18b62ba6c",
+        "bytes": 211050,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_6b2b77b938664ff3593137edba352da64947224834d6c38e5639677e0529d681",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/2218.efaf322aab.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/2218.efaf322aab.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "6cf46e76be0989cd48e89fccfbc69481906a74ab74ea22c2bb8d8c7f11279f9b",
+        "bytes": 154230,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_6eb7470d556b159540a998bb4bf21288b094360cf9e3c01d304fdca82cc644ab",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/lib-router.9092532d38.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/lib-router.9092532d38.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "a64290a3e12c27c635ed5b916ce76f584901f86e918ac541b744781f80de66db",
+        "bytes": 38309,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_6f80ce96ddb2eb15361ae8c03d9b04d927b1699787761f8dcca0a2605fd6c45e",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/2753.61204dc112.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/2753.61204dc112.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "f573b5cc257f59f5b19a4f36483a16f8ba0e4318de5b160f99fc8ffe1254be9a",
+        "bytes": 20838,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_6ffd3bef67ddde2f2361f57c4099c5ec5a0ac1b857f1472620be26eb8015cd90",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.hackerrank.com/work/home?message=QWN0aXZhdGlvbiBzdWNjZXNzZnVsLg==",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-53-0ea284547c07aed528d69718f593173f5ccffe3d286d1619e6a3281d27a04b7f.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "cd4e02c5f26becc2a6aaed25c66dfabe8b5c9a2814ca571ca781806f5860ac22",
+        "bytes": 46,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_70b64ee7548f14a4739462d0e4aba12dafa1b5cd28cef38e3d5b3570c5b80738",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/4343.71f3a028cb.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/4343.71f3a028cb.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "5e96e80a60fb4a48e53a8405d2c65becd022f160d5112530f73c09eca6ba078e",
+        "bytes": 11445,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_73b4ec30c344257dec95dc65094049273589fdadbb7a2cf5859b16d0f5951f18",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/hackerrank_r_work_homepage_hrds.a49b6bf9d7.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/hackerrank_r_work_homepage_hrds.a49b6bf9d7.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "90ff5a2375e6e0a8d3fb01ca6f3f2a8570aa029bbeaa3ef0ccb8cd7df72b6215",
+        "bytes": 104593,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_76be3b3f5f5f8d017d80ddc7ad34d10cde9c162a74bea3ef1a50e69ef41ac737",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/9183.174833dae2.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/9183.174833dae2.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "13d7493cbe30a43c005c4ba1907414efe0f553ef066471fc6541368e19725194",
+        "bytes": 28804,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_794d7067a0ac68fc4a112fe29312f4df2bb617c11a2b5bdbab539b56a79b0a8b",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/3299.bcecd30fa2.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/3299.bcecd30fa2.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "8ea4f415d560491799c5748c67876ea5778a5d9aaa415232240b2fea4def698c",
+        "bytes": 33460,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_7bfb6d34b6692ddd15ffca182fc72413c6d35722cf6bb530eb483339da246de2",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/6969.9b6f45b802.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/6969.9b6f45b802.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "f687a30226184540e2b414214f002c09c3459bad39c9ee541ab22b906ace0c34",
+        "bytes": 43224,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_7f1ac4ac59ed80414a1c47ff39bd1ad149e071651a478c4259575561330f2336",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/2868.bb592deacf.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/2868.bb592deacf.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "9f0b97e332ad3378f65e4e2a82aacffefa37f2189f0f1d3b1f453000e5be893b",
+        "bytes": 282711,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_80a6cac608c5956d24d6a016f71ee4e84ddf1e118c0ad964720497ae23460ebd",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/7220.ecf0cf665a.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/7220.ecf0cf665a.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "47c7973068e2aa64867c4bc75646ad909901ab2205224ceab02a4e2f87a867dd",
+        "bytes": 77622,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_8192be97573d1a54541a3c916017b308cd18c8e1c253ac5491ba3410974992af",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/8711.4bebe8b1af.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/8711.4bebe8b1af.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "28fcb559398cd66226aea477b7c28c9e71a73d16049c6f54a017af0416d6dad6",
+        "bytes": 1814301,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_839163538b3c9ee99be1b912796676d57e62ba54a36b374ad53b65bd48970a97",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/2095.c958ec62f9.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/2095.c958ec62f9.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "c7921ed3a291ea9f511b831197ea43fb5a87bb00cb8bcc433b37a21d8148ac35",
+        "bytes": 177327,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_841fd4f29dd1d0b9751bad4f82b57796ac764bc2f92fd5f7ce54dd6c2cd14d1f",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/2297.26616ce6ed.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/2297.26616ce6ed.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "6aa583fee4ec596503014b77ed897747f909bae71b0702f388814b5a53b04aed",
+        "bytes": 25680,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_86b3039f5f70b07ac55722cab9c33e6034fbfb24324ab4b189c859cf7208b897",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/9189.d029ff0fbe.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/9189.d029ff0fbe.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "1781adcd2fb1585db2994ef7f98389f6aeda8a55d4bdfdfb6529f2ec2a10ae94",
+        "bytes": 49420,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_86d6188ba6a5df16e306158f8ee3aa1f02fd16a13825814bad3529e5c45245cd",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/3442.d2df0f8470.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/3442.d2df0f8470.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "40c700d038698828ea1c1170d27ee840e351aa1ae342c00efea0319837405be2",
+        "bytes": 4387,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_873819196651133e4f8a4c52a41c1012406ce338f56125fbb624a7ce96ebc84e",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/hackerrank_r_interviews_list.e88e2a7dd1.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/hackerrank_r_interviews_list.e88e2a7dd1.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "e5016013e4ef5ab2cfc15902c9de8505c1e42120d3359876770cd9125811eead",
+        "bytes": 150688,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_887650db2a4d024d4adc908a6bfe9809b70cdebf5f8c56e351e6c1ae7b3faad1",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/hackerrank_r_library.844c8632c1.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/hackerrank_r_library.844c8632c1.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "e98cddf4d51c705c98885cd4e39d19659d80903b0c6e166053413cc327d1d382",
+        "bytes": 63933,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_8a100b485a213a26d39f4dd8ae3b4426f8b403f09947fed8ba8a75d42c56533e",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/4513.d0efae3eb4.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/4513.d0efae3eb4.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "97ac3e68d15eb228e8b2f1158c61c8184fe3194e7863a28fb5e92d73bf7bc01d",
+        "bytes": 6721,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_8f37abca24f89b6f4e7726b7fa149bdf2f0f1df392f1e940acd9de0bd541e97c",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/2722.e17e7e0fda.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/2722.e17e7e0fda.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "1527ca73789c9c877861859ab0b362386bb9db2acb9d19c3c02174244605c1f5",
+        "bytes": 33997,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_925a6a18f70541abcf9b2289a71fbe5827957fd2479132656554aee61e2bff11",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.hackerrank.com/work/home?message=QWN0aXZhdGlvbiBzdWNjZXNzZnVsLg==",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-70-066e14be239bf3680e7c1aaa407396aea782a21a8bafb12df2be070ebbcc35a8.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "69cd26c61a9a602b2ee083d5b17bf012d28c772b5337c7e8b94f90527f72764e",
+        "bytes": 1367,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_97d8f1a9221d43fa3b8bcabbb93f2828b9049ded0f24d2d9bde8205f19004408",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/756.8d30c0ed60.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/756.8d30c0ed60.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "dd425c9f72effa111416bcb2cbef6edc65060b6647fa90fcc9c148db23122c76",
+        "bytes": 29761,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_99033cd65a58d9760801465851d0d8cd3d28e2637b049bf372c2d53c0f90f7e8",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/7182.32ddf00656.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/7182.32ddf00656.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "e36e89730e86e8daac360b4f903b57d3d020eccf1521cb39e6299c66b0b6464d",
+        "bytes": 4819,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_994ec0123d3c7a66fad43988f2e2e88e986b0dabb356babf8110050a9357948f",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/9086.10bbc0b8fb.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/9086.10bbc0b8fb.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "9ae38500c00cfb976efc28ad3bd66ba0cc37a709409414c837e8511c3c764cd1",
+        "bytes": 1547031,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_9a54336f66a3c415f208f965a6fef6ca03889718e4d793c28bdde5b6abfa7787",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/5249.ef9bada4eb.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/5249.ef9bada4eb.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "d122d3319dca632f782fd190f476b38a07ae330140e05917bba9cd9fdb9dcc2c",
+        "bytes": 11345,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_9e25c89e28d08eb3a47dcfca60bbb91073aa51a3b906f87e093e0c7e10a1256f",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/4119.6f8d126e6c.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/4119.6f8d126e6c.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "f0a5db8fdc5a393343b87e1c28ce8cebb5dc4dee8dfe0a183206572bd978334e",
+        "bytes": 159193,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_9e2f1eb4a270c6a9f88d5f502fd4ae9c6344160e81709dd37739f3e4c5bd5c6c",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/hackerrank_r_app.3fc36c8815.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/hackerrank_r_app.3fc36c8815.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "d0866142fc6e05158caea6307e1c08297ed309721278d9f809497d6dbac56b00",
+        "bytes": 142730,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_a67340a022688666c27412229caf5ba41d68a37432308856f4c351be5c5f65ee",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/9672.7aa69a8e33.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/9672.7aa69a8e33.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "9bf14f0daa660350115be46161b1652eba181cbc7c401beefb80ff7ab94a8c17",
+        "bytes": 104601,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_abba873ebc8f58ad3d1b72408729aa9da12ee81e2d98a8bb669fd5447d80e606",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/7689.0e893ee33b.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/7689.0e893ee33b.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "0638af072a7d16ec90994d5b701f65cb6032b6d21c8f57fe0f537d8a6ef2b54f",
+        "bytes": 1901060,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_aed4ad7a1e40556fdffcb38692bc5b6129af6de9a600ddb53922785720a1f3c1",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/1143.11b4e81f57.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/1143.11b4e81f57.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "7e420a5b4fa5c6a8478f85dbcf51af2e0a9a1e86f0b88482c8b3a3b68abc81fe",
+        "bytes": 14751,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_b15f302ac5449eddc526a1ee3a81d61cf38a1fe2cd8c7fba3b54f5461c908973",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.hackerrank.com/work/home?message=QWN0aXZhdGlvbiBzdWNjZXNzZnVsLg==",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-80-1ff453e3b552e108182a71e43652c1e37e95aeb3fbf908e205e027ecf548628c.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "4348415791bd07307047facc136d09aca8281f8769e1ae0d07455e1968c4e7cb",
+        "bytes": 4700,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_b421a961571a1df15c5a63d0409712c6727dfd75f200aa79aeb69c2d80123f75",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.hackerrank.com/work/home?message=QWN0aXZhdGlvbiBzdWNjZXNzZnVsLg==",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-81-85c7f56b1f6830c16343fd15aa325e8424f66bbe31f1e2be6c857c8dda2008f6.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "f32ca67c8f38eca0503385d29593f2f427f3f327ac281a5d4ac8d32d41d0e743",
+        "bytes": 1506,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_b76fd05c78950ca0b9b1445b1b6390bb7e9139f3f2c4f00b0a891d1831abb8cb",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/792.35113039c4.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/792.35113039c4.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "f5293209ad0555ddccba85e571e8ccca3b6429ad20de1e97478e7d6fde3c768c",
+        "bytes": 24075,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_b773795efb2d5ac163b4ba58bda8929a10c29f762e6248d9231c13deedf27548",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.hackerrank.com/work/home?message=QWN0aXZhdGlvbiBzdWNjZXNzZnVsLg==",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-83-a31a0ad46ccb72260ee96844ac131d28a9d0eb181d482bb650cdcd8e21339ae0.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "feb0ea3c3a7dd6ec0a0fddb05d05f1620615200c773c6044913247ae514fd21e",
+        "bytes": 29,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_bb4fa76fee0991bfba8e4396792a428c5004b2f0adbe5b604817c6a0bec168d9",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/3887.c1271eebb0.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/3887.c1271eebb0.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "427b07393cca476adb14d046acd627196908f6ca87a9f38ad44cd4ce47890634",
+        "bytes": 11598,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_c08406134ef909ef9647e5e68987eb17d70ae9acb94c7cf4bed479923ecd74b0",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/3792.9574e27384.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/3792.9574e27384.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "5ddeade6c9f3cbaa65ee57a1cf53dd24b370111ee3ee8d269e8cbdc7c73d7091",
+        "bytes": 25449,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_c189968d0b1d9039e7b46a2d1408957cf6711c002e6443c74ec2daea090eaa4b",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/hackerrank_r_testinsights.6ee51ca82b.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/hackerrank_r_testinsights.6ee51ca82b.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "e081b18c8160974a3d455730b749bcd399af493f35eb93779db9aa60f8b2fee7",
+        "bytes": 54316,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_c18e66f82966f425a7cbac5ce2504423edb42169d0974cd95b5e4614e11f7af7",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.hackerrank.com/work/home?message=QWN0aXZhdGlvbiBzdWNjZXNzZnVsLg==",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-87-325241e326a3ccdecb4928833c0f8e3123050f43a51fa5e1d72d101ab9d20347.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "d9cf2d51c7405b60e53ad8b68a08d148021f392f9992a0c543ab448e14389212",
+        "bytes": 341,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_c8d6218f36a0d9d0a505e9c533d1f02a08abea2bc63b38f0f30abd69ad9ca208",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/hackerrank_r_work.6098f068ec.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/hackerrank_r_work.6098f068ec.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "e92445111f2a160608dcfd4cce0b1246620de3446b05934eb7f08b1ba848660e",
+        "bytes": 487776,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_caf87fd25a7cffb2066a32b7f306c3d179c85fa694513ec64461347cec8c6fae",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.hackerrank.com/work/home?message=QWN0aXZhdGlvbiBzdWNjZXNzZnVsLg==",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-89-2fffb828efcd81c7be02b3dfe24fb719df509fdc2fd3203e1348cc0157e52f17.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "17724b7086515af6b0e8a4f2eb6932d2e77052e09a10fca2204214c0be4380c9",
+        "bytes": 40,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_cc64dd93c4806fbc6053e612207823d10483e5cb606c39207a835a54cac64177",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/7481.b4ac92cc42.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/7481.b4ac92cc42.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "a3347fae50df121b3abb54115bb6c5824e6d350788f13ccc24726a020da8c712",
+        "bytes": 51453,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_d27877ade5189284c1d2732e45aab5315dffb81a1db9e7e5f1c383f0ac0f9536",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/hackerrank_r_interviews_base_layout.0ad858db78.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/hackerrank_r_interviews_base_layout.0ad858db78.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "63ae5e3a88798d07c88ffe31eb585c583444b73454abeb8e5de9e994b781410d",
+        "bytes": 6263,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_d5f08d4e3fede0240976d483355648bbe3e677128327885e72b6b27383f48d00",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/9313.b9ef925adc.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/9313.b9ef925adc.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "55d0a534dd2f20d7ecdd7490605c7b8cf43d97c5b8ab48af7495a90dbc3d127e",
+        "bytes": 91056,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_d6d158f9caf945c9e565aaaf0d66a18632881aa4a76946c2ce6622bcf6ad9716",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/hackerrank_r_work_i18n_config.c40d9924b2.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/hackerrank_r_work_i18n_config.c40d9924b2.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "ba12b47d41ac3443cb29a57849854a1e8452e0a63659bdf6003f088f9f8c43ea",
+        "bytes": 463,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_d9abf2ad1dd1657374f48796ae72f3c0803e3a1645cf876cd8c2a6628e850621",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/227.84731dd8cf.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/227.84731dd8cf.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "373cf54113064e2ca2b2d57683093b04c4e1dc09cd93521861c51ea12535d32a",
+        "bytes": 659690,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_dab2505e211af95946472a322c6083979ba6bd7f74d8fd59addea6263ef61d70",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/4687.41a178ae6a.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/4687.41a178ae6a.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "ca46f844d9b5568708fe8dc928190d428bd8049af5b9b4b2bb2267a9e5832ea8",
+        "bytes": 14615,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_e2b0a5217a4cbacc3e91252c552b8885c9327f02788972a271a8601d94c2c64d",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/hackerrank_r_trial_banner.4802c11d41.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/hackerrank_r_trial_banner.4802c11d41.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "6bef55b133a0ac37e4a2272aacbfceee4dcac558b59957037bef0aef4e6d98b4",
+        "bytes": 1223,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_e2beef1af4cf01fdbd8ea913daae2a8db4210d289eed0d05cf32e1e64c5acc60",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/hackerrank_r_maintenance_notification.0ba5cd9319.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/hackerrank_r_maintenance_notification.0ba5cd9319.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "7a9e2bf132d7dc544b38ff753bf50c439e3c263c29f90a5e0ad2ee0a09b96fb3",
+        "bytes": 3062,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_e86e6b6d2d2673a37c5a93306dd5c4d4e0e2fb4dcf738784bd08e62b14cbf1ed",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://www.hackerrank.com/work/home?message=QWN0aXZhdGlvbiBzdWNjZXNzZnVsLg==",
+      "content": {
+        "state": "exported",
+        "relative_path": "isolated/source-98-a2c05a0175f92e8fe39313c0afe830f9d9603d3bc66bd9f505a2261879e4096a.js",
+        "layout": "isolated",
+        "layout_reason": "URL path is not an ordinary portable JavaScript module path.",
+        "sha256": "bd3663564ad3c049ab46ee237ea7ca2d19930a355d5cabd6db18e10ee3b59222",
+        "bytes": 656,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_ed45d18a7d2a6b1f807018423660ea5f14bf070e27230ed4109ab2fa1cdcbeb1",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/2082.d3dcda1632.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/2082.d3dcda1632.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "c10216404bcc41f40e6292e0ec428ef7684365335565a516e43de4daf7c396fc",
+        "bytes": 24891,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_ee9fc35bb62947015ba588145e9fb37ee028f7f55903946ede3bb56b3dc9e7e4",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/1337.1fc6a6645c.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/1337.1fc6a6645c.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "49d50943484521bbe1f965d344373c29bc1b6acfadeba77363f1097548078965",
+        "bytes": 24798,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_f3a33e0ec5e26b37c87406dc70cf12e382dd4135ad1693c63ca9bff0396363c1",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/hackerrank_r_insights_looker_embed.85544b14d1.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/hackerrank_r_insights_looker_embed.85544b14d1.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "f5ce1185d1fcc757e60ddf49fd0085f6fb4159a3b2e4d97c0227e209c22389eb",
+        "bytes": 2775,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_f456b0c3517e197b8eb6223150868b8aa9ee87d7368ce638632e3f1a7cbee54c",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/3698.8f875d7202.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/3698.8f875d7202.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "4309d25721895825c023a7b028eddafe91cfa94b4ac35437938da002a5df920b",
+        "bytes": 40504,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_f47695bb13c40f2b1a4334bc5a3dc1951576d68c1e6e9da402f7ccf137804926",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/3886.15d967f124.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/3886.15d967f124.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "32ab62f3ed378ec29c3a3fdac1b44fa5ade8d8e8eecb0f789f90a4db11012816",
+        "bytes": 29960,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_f883431becafc5d501c5e4023c47d1c5a26195e64711e9fef8c61a5aa7211efc",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/9279.a257bc0f8f.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/9279.a257bc0f8f.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "8a29e3c3d03f3a7aeedd4de439d95e18f7763f14f1c7f59891742f8984042505",
+        "bytes": 180097,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_f9c0a4931dd11c328e9ba9cc1d298cb31dab970a65f0a52623fa3cedf76dc421",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/2348.ce8f8441aa.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/2348.ce8f8441aa.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "1e1e6147be61b870e9ac42bbbb1609ead7915a4f36a8ab26d5444971c3a8f581",
+        "bytes": 8639,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    },
+    {
+      "source": {
+        "kind": "page-script",
+        "script_key": "scr_feaf999e830cd9a5105515b5bb986974aa9fa176e9bc3edc8f4ae2c17db80c37",
+        "frame_id": "BFDC7CC6A02D54679AB278FEE4794177",
+        "is_module": false,
+        "language": "JavaScript",
+        "source_map_url": null
+      },
+      "url": "https://hrcdn.net/fcore/assets/static/js/async/1278.76e52db5fa.js",
+      "content": {
+        "state": "exported",
+        "relative_path": "origins/e1009e7c6683e7d22bc3d3f79bfc5d284847cd58d05112741ce589854ce7a862/fcore/assets/static/js/async/1278.76e52db5fa.js",
+        "layout": "url-path",
+        "layout_reason": null,
+        "sha256": "3e5d29fc2c6ae160bb6caef0a0b66171e528d107a935163adbce6dd6fd088639",
+        "bytes": 11164,
+        "media_type": "text/javascript",
+        "redacted": null,
+        "representation": "debugger-source-utf8"
+      }
+    }
+  ],
+  "limitations": [
+    "Observation starts when REA attaches; prior network and console activity is unavailable.",
+    "Worker targets are a final inventory snapshot, not worker-session observation. Their attached flag describes any debugging client; this page-session collector does not observe worker network, console, or script events, and short-lived workers may be absent from the snapshot.",
+    "Raw network headers, bodies, cookies, storage values, console objects, and WebSocket payloads are never retained; explicitly requested primitive console text is retained verbatim, while payload captures retain value-free shapes.",
+    "Source maps are reported only as declarative URLs and are not fetched.",
+    "URL-less scripts and console events without an allowed source URL are excluded because their origin cannot be proven.",
+    "CDP discovery could not establish the target's debugger attachment state.",
+    "Only script bytes retained in this capture are exported. Sources are not refetched or executed, and a response or Debugger source does not prove execution.",
+    "Ordinary unambiguous URL paths preserve relative module layouts by origin, including case-distinct spellings. Query variants, exact path collisions, file/directory prefixes, inline sources, and unrepresentable paths are isolated. A case-distinct pair is isolated only when the destination filesystem cannot store both spellings; the record names that pair. Browser module relationships of isolated paths remain unknown.",
+    "Local JavaScript analysis does not implement browser import maps, root-relative URL resolution, remote URL loading, or browser runtime behavior. It may strip import queries and fragments; isolated variants are not canonical targets.",
+    "Source-map declarations are retained as metadata. No source maps or missing dependencies are fetched or reconstructed.",
+    "Scenario response bytes preserve the output of Playwright's Response.body() API; any source-body provenance caveat from the capture is retained in this manifest. Debugger sources are the exposed text encoded as UTF-8. Redacted bytes are exported exactly as retained, and may no longer parse as JavaScript."
+  ]
+}

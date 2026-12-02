@@ -1,5 +1,1 @@
-# Exclude raw per-session REA capture exports containing private interview URLs/tokens
-# (All 3,053 clean static CDN JS/CSS/font/image chunks are tracked under extracted/hrcdn/)
-extracted/interview-pair/
-extracted/chakra-ai-interviews/
-extracted/work-dashboard/
+# No ignored extraction folders
