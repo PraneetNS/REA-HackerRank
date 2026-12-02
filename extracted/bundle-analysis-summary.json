@@ -1,0 +1,1998 @@
+{
+  "total_files": 3053,
+  "total_mb": 155.08,
+  "by_extension": {
+    ".woff": 83,
+    ".woff2": 117,
+    ".ttf": 78,
+    ".webp": 1,
+    ".png": 23,
+    ".svg": 73,
+    ".js": 2469,
+    ".css": 201,
+    ".jpg": 2,
+    ".eot": 5,
+    ".otf": 1
+  },
+  "by_app": {
+    "ai-interviews": {
+      "count": 1347,
+      "mb": 56.02
+    },
+    "ckeditor": {
+      "count": 1,
+      "mb": 0
+    },
+    "community-frontend": {
+      "count": 1,
+      "mb": 0.05
+    },
+    "fcore": {
+      "count": 695,
+      "mb": 44.57
+    },
+    "hackerrank": {
+      "count": 10,
+      "mb": 0.46
+    },
+    "mxGraph": {
+      "count": 2,
+      "mb": 0.04
+    },
+    "og": {
+      "count": 1,
+      "mb": 0.1
+    },
+    "pair-frontend": {
+      "count": 993,
+      "mb": 53.84
+    },
+    "s3_pub": {
+      "count": 3,
+      "mb": 0
+    }
+  },
+  "key_named_files": [
+    {
+      "rel": "fcore/assets/static/js/async/hackerrank_r_interviews_list.e88e2a7dd1.js",
+      "bytes": 150688
+    },
+    {
+      "rel": "fcore/assets/static/js/async/hackerrank_r_asciinema_player.0cecaac571.js",
+      "bytes": 147702
+    },
+    {
+      "rel": "fcore/assets/static/css/async/codeshell_editor_theme_m.6eceae53da.css",
+      "bytes": 105198
+    },
+    {
+      "rel": "fcore/assets/static/js/async/hackerrank_r_interviews_report_view.92abb7ec6b.js",
+      "bytes": 82740
+    },
+    {
+      "rel": "fcore/assets/static/css/async/hackerrank_r_interviews_list.71fe50249e.css",
+      "bytes": 52594
+    },
+    {
+      "rel": "fcore/assets/static/css/async/hackerrank_r_asciinema_player.83e0bbed8b.css",
+      "bytes": 47504
+    },
+    {
+      "rel": "fcore/assets/static/js/async/hackerrank_r_codeshell_lib.0d38ae1f89.js",
+      "bytes": 46036
+    },
+    {
+      "rel": "ai-interviews/_next/static/assets/images/chakra-design.png",
+      "bytes": 45860
+    },
+    {
+      "rel": "ai-interviews/_next/static/assets/images/chakra-design-2x.webp",
+      "bytes": 41682
+    },
+    {
+      "rel": "fcore/assets/static/js/async/hackerrank_desktop_app.932dd11a85.js",
+      "bytes": 36671
+    },
+    {
+      "rel": "fcore/assets/static/js/async/hackerrank_r_interview_v2.3a9ab156ba.js",
+      "bytes": 29715
+    },
+    {
+      "rel": "fcore/assets/static/js/async/hackerrank_r_mock_interviews.5038d1de67.js",
+      "bytes": 22406
+    },
+    {
+      "rel": "pair-frontend/_next/static/media/Assistant-Bold.c8f39f24.woff2",
+      "bytes": 20380
+    },
+    {
+      "rel": "pair-frontend/_next/static/media/Assistant-Medium.1e75d8e6.woff2",
+      "bytes": 20320
+    },
+    {
+      "rel": "pair-frontend/_next/static/media/Assistant-Regular.7acbabb8.woff2",
+      "bytes": 20232
+    },
+    {
+      "rel": "pair-frontend/_next/static/media/Assistant-SemiBold.167acbf8.woff2",
+      "bytes": 20212
+    },
+    {
+      "rel": "fcore/assets/static/js/async/hackerrank_r_interview.9891599500.js",
+      "bytes": 18899
+    },
+    {
+      "rel": "fcore/assets/static/css/async/hackerrank_r_interviews_report_view.b6156acc4e.css",
+      "bytes": 18063
+    },
+    {
+      "rel": "fcore/assets/static/css/async/hackerrank_r_interview.58a082802b.css",
+      "bytes": 16385
+    },
+    {
+      "rel": "fcore/assets/static/css/async/hackerrank_desktop_app.7440b32da7.css",
+      "bytes": 16240
+    },
+    {
+      "rel": "fcore/assets/static/css/async/hackerrank_r_interview_v2.55d533d4c0.css",
+      "bytes": 14765
+    },
+    {
+      "rel": "fcore/assets/static/css/async/hackerrank_r_frontend_mock_interviews.29060e88c1.css",
+      "bytes": 14377
+    },
+    {
+      "rel": "fcore/assets/static/css/async/hackerrank_r_mock_interviews.5b500ef4ac.css",
+      "bytes": 14272
+    },
+    {
+      "rel": "fcore/assets/static/js/async/hackerrank_r_test_integrity_settings.195d228e04.js",
+      "bytes": 12135
+    },
+    {
+      "rel": "fcore/assets/static/js/async/hackerrank_r_frontend_mock_interviews.d3ea209f23.js",
+      "bytes": 11563
+    },
+    {
+      "rel": "fcore/assets/static/js/async/hackerrank_r_company_interview_preparation_settings.0663027516.js",
+      "bytes": 10752
+    },
+    {
+      "rel": "ai-interviews/_next/static/chunks/pages/interviewers/[interviewId]/candidates/[attemptId]/session-playback-f6b55e5bed7ad4e1.js",
+      "bytes": 10273
+    },
+    {
+      "rel": "ai-interviews/_next/static/assets/logos/chakra-wordmark.svg",
+      "bytes": 9838
+    },
+    {
+      "rel": "fcore/assets/static/css/async/hackerrank_r_interviews_base_layout.4b2a5096fd.css",
+      "bytes": 6485
+    },
+    {
+      "rel": "fcore/assets/static/js/async/hackerrank_r_interviews_base_layout.0ad858db78.js",
+      "bytes": 6263
+    },
+    {
+      "rel": "fcore/assets/static/js/async/hackerrank_r_attempt_report_proctor.dd019231d5.js",
+      "bytes": 6044
+    },
+    {
+      "rel": "fcore/assets/static/css/async/hackerrank_r_company_interview_preparation_settings.306d3efbd0.css",
+      "bytes": 3212
+    },
+    {
+      "rel": "fcore/assets/static/js/async/hackerrank_r_interviews_recording_view.b8c8ad7e2a.js",
+      "bytes": 3108
+    },
+    {
+      "rel": "fcore/assets/static/js/async/hackerrank_r_attempt_report_proctor_feedback.e07450cdc1.js",
+      "bytes": 2412
+    },
+    {
+      "rel": "fcore/assets/tutorials/interview-icon-0a1fffc97c.png",
+      "bytes": 1326
+    },
+    {
+      "rel": "ai-interviews/_next/static/chunks/pages/interviewers-ccce548dc4eebee1.js",
+      "bytes": 1256
+    },
+    {
+      "rel": "ai-interviews/_next/static/assets/logos/chakra.svg",
+      "bytes": 1252
+    },
+    {
+      "rel": "fcore/assets/static/css/async/hackerrank_r_interviews_recording_view.db80aa5805.css",
+      "bytes": 835
+    },
+    {
+      "rel": "fcore/assets/static/js/async/hackerrank_r_interview_licenses_promo_banner.e19e498fd0.js",
+      "bytes": 701
+    },
+    {
+      "rel": "fcore/assets/static/css/async/hackerrank_r_interview_licenses_promo_banner.e655d05343.css",
+      "bytes": 351
+    },
+    {
+      "rel": "fcore/assets/static/js/async/codeshell_editor_theme_m.8690cc6e78.js",
+      "bytes": 119
+    }
+  ],
+  "findings": {
+    "proctoring_apis": [
+      {
+        "term": "clipboard",
+        "count": 349,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/10332.dd98d505a216c64a.js",
+          "ai-interviews/_next/static/chunks/107010c7.4637eebc1db9df1a.js",
+          "ai-interviews/_next/static/chunks/1174317d.117c7a7c51963c7f.js",
+          "ai-interviews/_next/static/chunks/1f8aec76.0de32d9755112926.js",
+          "ai-interviews/_next/static/chunks/2577b279.f41121ed8e67e293.js"
+        ]
+      },
+      {
+        "term": "writeText",
+        "count": 86,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/1f8aec76.0de32d9755112926.js",
+          "ai-interviews/_next/static/chunks/34252.8a8e7b9a6993939d.js",
+          "ai-interviews/_next/static/chunks/45387.cf785d1933b0f5d7.js",
+          "ai-interviews/_next/static/chunks/4734-801116c393e0c52f.js",
+          "ai-interviews/_next/static/chunks/77563-248c838264a093dd.js"
+        ]
+      },
+      {
+        "term": "visibilitychange",
+        "count": 84,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/05c3166f-2eebe3ceaa5fd87c.js",
+          "ai-interviews/_next/static/chunks/1f8aec76.0de32d9755112926.js",
+          "ai-interviews/_next/static/chunks/34252.8a8e7b9a6993939d.js",
+          "ai-interviews/_next/static/chunks/39877.e3efe13213881e35.js",
+          "ai-interviews/_next/static/chunks/45387.cf785d1933b0f5d7.js"
+        ]
+      },
+      {
+        "term": "readText",
+        "count": 52,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/34252.8a8e7b9a6993939d.js",
+          "ai-interviews/_next/static/chunks/9cf6e803.be19e617569e17f3.js",
+          "fcore/assets/static/js/async/1821.d4138d7a57.js",
+          "fcore/assets/static/js/async/705.df3ef12727.js",
+          "fcore/assets/static/js/async/8729.5cb073ca1e.js"
+        ]
+      },
+      {
+        "term": "fullscreenchange",
+        "count": 40,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/05c3166f-2eebe3ceaa5fd87c.js",
+          "ai-interviews/_next/static/chunks/2cc084c3.5a3d41b6ee5c60d7.js",
+          "ai-interviews/_next/static/chunks/353e0d61-17e2432327698273.js",
+          "ai-interviews/_next/static/chunks/39877.e3efe13213881e35.js",
+          "ai-interviews/_next/static/chunks/4ecee8c4-18c02a4262287c7f.js"
+        ]
+      },
+      {
+        "term": "requestFullscreen",
+        "count": 40,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/2cc084c3.5a3d41b6ee5c60d7.js",
+          "ai-interviews/_next/static/chunks/353e0d61-17e2432327698273.js",
+          "ai-interviews/_next/static/chunks/4ecee8c4-18c02a4262287c7f.js",
+          "ai-interviews/_next/static/chunks/53276.302c5c2e0bef348d.js",
+          "ai-interviews/_next/static/chunks/79384.b5f27ca514cf07d6.js"
+        ]
+      },
+      {
+        "term": "webkitRequestFullscreen",
+        "count": 22,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/2cc084c3.5a3d41b6ee5c60d7.js",
+          "ai-interviews/_next/static/chunks/353e0d61-17e2432327698273.js",
+          "ai-interviews/_next/static/chunks/4ecee8c4-18c02a4262287c7f.js",
+          "fcore/assets/static/js/async/2722.e17e7e0fda.js",
+          "fcore/assets/static/js/async/377.c54fbcfab6.js"
+        ]
+      },
+      {
+        "term": "oncopy",
+        "count": 12,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/12237-c5f4c44ed1396bbf.js",
+          "ai-interviews/_next/static/chunks/39877.e3efe13213881e35.js",
+          "ai-interviews/_next/static/chunks/58158.40ee7b638947ffae.js",
+          "fcore/assets/static/js/async/7600.1ecc1b50b9.js",
+          "fcore/assets/static/js/async/863.08c6221291.js"
+        ]
+      },
+      {
+        "term": "onpaste",
+        "count": 11,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/12237-c5f4c44ed1396bbf.js",
+          "ai-interviews/_next/static/chunks/39877.e3efe13213881e35.js",
+          "ai-interviews/_next/static/chunks/58158.40ee7b638947ffae.js",
+          "fcore/assets/static/js/async/7600.1ecc1b50b9.js",
+          "fcore/assets/static/js/async/hackerrank_r_excalidraw.c64f592d86.js"
+        ]
+      },
+      {
+        "term": "getDisplayMedia",
+        "count": 5,
+        "sample_files": [
+          "pair-frontend/_next/static/chunks/94099-850b6094350507df.js",
+          "pair-frontend/_next/static/chunks/e55dabe5.4ce167f4201a6bad.js"
+        ]
+      },
+      {
+        "term": "desktopApp",
+        "count": 1,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/63371-7ede7360e90601b3.js"
+        ]
+      },
+      {
+        "term": "secure_mode",
+        "count": 1,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/react-syntax-highlighter_languages_refractor_gml.d983f95613d37cec.js"
+        ]
+      }
+    ],
+    "integrity_signals": [
+      {
+        "term": "plagiarism",
+        "count": 67,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/78006-84b72a250754fb29.js",
+          "ai-interviews/_next/static/chunks/pages/sample-report-8d5c5f45a4f3e0b9.js",
+          "fcore/assets/static/js/async/221.16633545a7.js",
+          "fcore/assets/static/js/async/227.84731dd8cf.js",
+          "fcore/assets/static/js/async/3547.6313348498.js"
+        ]
+      },
+      {
+        "term": "watermark",
+        "count": 28,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/2cc084c3.5a3d41b6ee5c60d7.js",
+          "ai-interviews/_next/static/chunks/94546.7a8dcdba95f1f0a8.js",
+          "fcore/assets/static/js/async/6754.21fd8222ad.js",
+          "fcore/assets/static/js/async/8729.5cb073ca1e.js",
+          "fcore/assets/static/js/async/hackerrank_r_testsettings.ae821c5e85.js"
+        ]
+      },
+      {
+        "term": "TAB_SWITCH",
+        "count": 28,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/4ecee8c4-18c02a4262287c7f.js",
+          "ai-interviews/_next/static/chunks/78006-84b72a250754fb29.js",
+          "ai-interviews/_next/static/chunks/pages/sample-report-8d5c5f45a4f3e0b9.js",
+          "fcore/assets/static/js/async/221.16633545a7.js",
+          "fcore/assets/static/js/async/227.84731dd8cf.js"
+        ]
+      },
+      {
+        "term": "Plagiarism",
+        "count": 20,
+        "sample_files": [
+          "fcore/assets/static/js/async/221.16633545a7.js",
+          "fcore/assets/static/js/async/227.84731dd8cf.js",
+          "fcore/assets/static/js/async/4417.fa3fd4d3ce.js",
+          "fcore/assets/static/js/async/6754.21fd8222ad.js",
+          "fcore/assets/static/js/async/hackerrank_r_attempt_report.1a32fb8aa1.js"
+        ]
+      },
+      {
+        "term": "FOREIGN_OBJECT",
+        "count": 16,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/12237-c5f4c44ed1396bbf.js",
+          "pair-frontend/_next/static/chunks/61622.8a737222ae15c28e.js"
+        ]
+      },
+      {
+        "term": "SUSPICIOUS_ACTIVITY",
+        "count": 15,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/66830-5e663308fec7a4cd.js",
+          "ai-interviews/_next/static/chunks/78006-84b72a250754fb29.js",
+          "ai-interviews/_next/static/chunks/pages/sample-report-8d5c5f45a4f3e0b9.js",
+          "fcore/assets/static/js/async/221.16633545a7.js",
+          "fcore/assets/static/js/async/227.84731dd8cf.js"
+        ]
+      },
+      {
+        "term": "asciinema",
+        "count": 15,
+        "sample_files": [
+          "fcore/assets/static/js/async/hackerrank_r_asciinema_player.0cecaac571.js",
+          "fcore/assets/static/js/async/hackerrank_r_attempt_report.1a32fb8aa1.js",
+          "pair-frontend/_next/static/chunks/81dc42c6.54ef43fae43c2dd3.js"
+        ]
+      },
+      {
+        "term": "integrity_summary",
+        "count": 11,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/66830-5e663308fec7a4cd.js",
+          "ai-interviews/_next/static/chunks/78006-84b72a250754fb29.js",
+          "ai-interviews/_next/static/chunks/pages/interviewers/[interviewId]/candidates-c01e22acc107b5e6.js",
+          "ai-interviews/_next/static/chunks/pages/sample-report-8d5c5f45a4f3e0b9.js",
+          "ai-interviews/_next/static/chunks/pages/_app-d55f336f4c9bd7b8.js"
+        ]
+      },
+      {
+        "term": "tab_switch",
+        "count": 10,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/78006-84b72a250754fb29.js",
+          "ai-interviews/_next/static/chunks/pages/sample-report-8d5c5f45a4f3e0b9.js",
+          "fcore/assets/static/js/async/227.84731dd8cf.js"
+        ]
+      },
+      {
+        "term": "PLAGIARISM",
+        "count": 10,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/78006-84b72a250754fb29.js",
+          "ai-interviews/_next/static/chunks/pages/sample-report-8d5c5f45a4f3e0b9.js",
+          "fcore/assets/static/js/async/221.16633545a7.js",
+          "fcore/assets/static/js/async/227.84731dd8cf.js",
+          "fcore/assets/static/js/async/hackerrank_r_attempt_report.1a32fb8aa1.js"
+        ]
+      },
+      {
+        "term": "integritySummary",
+        "count": 7,
+        "sample_files": [
+          "fcore/assets/static/js/async/221.16633545a7.js"
+        ]
+      },
+      {
+        "term": "tabswitch",
+        "count": 4,
+        "sample_files": [
+          "fcore/assets/static/js/async/227.84731dd8cf.js"
+        ]
+      },
+      {
+        "term": "Integrity_Summary",
+        "count": 3,
+        "sample_files": [
+          "fcore/assets/static/js/async/hackerrank_r_personal_profile_settings.2d1aca67fb.js",
+          "fcore/assets/static/js/async/hackerrank_r_testreportslisting.79a5605939.js"
+        ]
+      },
+      {
+        "term": "DELETED_CODE",
+        "count": 2,
+        "sample_files": [
+          "fcore/assets/static/js/async/221.16633545a7.js",
+          "fcore/assets/static/js/async/227.84731dd8cf.js"
+        ]
+      },
+      {
+        "term": "deleted_code",
+        "count": 2,
+        "sample_files": [
+          "fcore/assets/static/js/async/227.84731dd8cf.js"
+        ]
+      },
+      {
+        "term": "multiple_faces",
+        "count": 2,
+        "sample_files": [
+          "fcore/assets/static/js/async/hackerrank_r_attempt_report_proctor.dd019231d5.js"
+        ]
+      },
+      {
+        "term": "MULTIPLE_FACES",
+        "count": 2,
+        "sample_files": [
+          "fcore/assets/static/js/async/hackerrank_r_attempt_report_proctor.dd019231d5.js"
+        ]
+      },
+      {
+        "term": "WATERMARK",
+        "count": 2,
+        "sample_files": [
+          "fcore/assets/static/js/async/hackerrank_r_testsettings.ae821c5e85.js"
+        ]
+      },
+      {
+        "term": "suspiciousActivity",
+        "count": 1,
+        "sample_files": [
+          "fcore/assets/static/js/async/227.84731dd8cf.js"
+        ]
+      }
+    ],
+    "ai_assistant_modes": [
+      {
+        "term": "chakra",
+        "count": 126,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/27165-b081777b48e065b3.js",
+          "ai-interviews/_next/static/chunks/4734-801116c393e0c52f.js",
+          "ai-interviews/_next/static/chunks/63371-7ede7360e90601b3.js",
+          "ai-interviews/_next/static/chunks/66830-5e663308fec7a4cd.js",
+          "ai-interviews/_next/static/chunks/77563-248c838264a093dd.js"
+        ]
+      },
+      {
+        "term": "aiAssistant",
+        "count": 79,
+        "sample_files": [
+          "fcore/assets/static/js/async/7600.1ecc1b50b9.js"
+        ]
+      },
+      {
+        "term": "Chakra",
+        "count": 78,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/4734-801116c393e0c52f.js",
+          "ai-interviews/_next/static/chunks/63371-7ede7360e90601b3.js",
+          "ai-interviews/_next/static/chunks/66830-5e663308fec7a4cd.js",
+          "ai-interviews/_next/static/chunks/78006-84b72a250754fb29.js",
+          "ai-interviews/_next/static/chunks/pages/403-9e70796a4014b4aa.js"
+        ]
+      },
+      {
+        "term": "inlineCompletion",
+        "count": 76,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/6ed002ec.3c833943bed10472.js",
+          "fcore/assets/static/js/async/8729.5cb073ca1e.js",
+          "fcore/assets/static/js/async/lsp_client.7215699cec.js",
+          "pair-frontend/_next/static/chunks/36043.a2858810e5ba815a.js",
+          "pair-frontend/_next/static/chunks/54812.44c351bdaf97e87e.js"
+        ]
+      },
+      {
+        "term": "aifluency",
+        "count": 56,
+        "sample_files": [
+          "fcore/assets/static/js/async/221.16633545a7.js",
+          "fcore/assets/static/js/async/227.84731dd8cf.js"
+        ]
+      },
+      {
+        "term": "AI_ASSISTANT",
+        "count": 16,
+        "sample_files": [
+          "fcore/assets/static/js/async/227.84731dd8cf.js",
+          "fcore/assets/static/js/async/hackerrank_r_work.6098f068ec.js",
+          "pair-frontend/_next/static/chunks/40790-b7238e645b21fa35.js"
+        ]
+      },
+      {
+        "term": "aiFluency",
+        "count": 14,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/78006-84b72a250754fb29.js",
+          "ai-interviews/_next/static/chunks/pages/sample-report-8d5c5f45a4f3e0b9.js"
+        ]
+      },
+      {
+        "term": "maxTokens",
+        "count": 8,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/1f8aec76.0de32d9755112926.js",
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/d8f5504a.c41f4f0afeb4a18b.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "ai_assistant",
+        "count": 7,
+        "sample_files": [
+          "fcore/assets/static/js/async/227.84731dd8cf.js",
+          "pair-frontend/_next/static/chunks/78034-a560d38cffd360d6.js"
+        ]
+      },
+      {
+        "term": "CHAKRA",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/63371-7ede7360e90601b3.js"
+        ]
+      }
+    ],
+    "editor_and_rtc": [
+      {
+        "term": "monaco-editor",
+        "count": 1754,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/1174317d.117c7a7c51963c7f.js",
+          "ai-interviews/_next/static/chunks/1f8aec76.0de32d9755112926.js",
+          "ai-interviews/_next/static/chunks/21008.7467367585901af9.js",
+          "ai-interviews/_next/static/chunks/34252.8a8e7b9a6993939d.js",
+          "ai-interviews/_next/static/chunks/3a1f3a3b.38eb12758e7faf7b.js"
+        ]
+      },
+      {
+        "term": "xterm",
+        "count": 296,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/107010c7.4637eebc1db9df1a.js",
+          "ai-interviews/_next/static/chunks/1f8aec76.0de32d9755112926.js",
+          "ai-interviews/_next/static/chunks/2577b279.f41121ed8e67e293.js",
+          "ai-interviews/_next/static/chunks/34252.8a8e7b9a6993939d.js",
+          "ai-interviews/_next/static/chunks/d4dc5021.5d0a9cde367e0926.js"
+        ]
+      },
+      {
+        "term": "codemirror",
+        "count": 208,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/311.d4af2915b0d2bf8e.js",
+          "ai-interviews/_next/static/chunks/39877.e3efe13213881e35.js",
+          "ai-interviews/_next/static/chunks/45938.1ac42b49328c7dc6.js",
+          "fcore/assets/static/js/async/3673.2a525cb604.js",
+          "fcore/assets/static/js/async/4221.60c364ef3a.js"
+        ]
+      },
+      {
+        "term": "pusher",
+        "count": 175,
+        "sample_files": [
+          "fcore/assets/static/js/async/167.dbfcc3af6f.js",
+          "fcore/assets/static/js/async/221.16633545a7.js",
+          "fcore/assets/static/js/async/227.84731dd8cf.js",
+          "fcore/assets/static/js/async/3299.bcecd30fa2.js",
+          "fcore/assets/static/js/async/3792.9574e27384.js"
+        ]
+      },
+      {
+        "term": "CodeMirror",
+        "count": 105,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/11f71d9d.39bc248ffc0a72e6.js",
+          "ai-interviews/_next/static/chunks/3949d334.7ee111b433c1c6bf.js",
+          "ai-interviews/_next/static/chunks/39877.e3efe13213881e35.js",
+          "ai-interviews/_next/static/chunks/45938.1ac42b49328c7dc6.js",
+          "ai-interviews/_next/static/chunks/7271c632.9785d02ebac7a772.js"
+        ]
+      },
+      {
+        "term": "codepair",
+        "count": 59,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/pages/_app-d55f336f4c9bd7b8.js",
+          "fcore/assets/static/js/async/1432.1f26aa0016.js",
+          "fcore/assets/static/js/async/227.84731dd8cf.js",
+          "fcore/assets/static/js/async/2722.e17e7e0fda.js",
+          "fcore/assets/static/js/async/3792.9574e27384.js"
+        ]
+      },
+      {
+        "term": "yjs",
+        "count": 32,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/122b6677.81f819257a261642.js",
+          "ai-interviews/_next/static/chunks/19021.dfd5f9ffc7d4fc7a.js",
+          "ai-interviews/_next/static/chunks/1f8aec76.0de32d9755112926.js",
+          "ai-interviews/_next/static/chunks/3a1f3a3b.38eb12758e7faf7b.js",
+          "ai-interviews/_next/static/chunks/3db2e58a.960dfa7508db0652.js"
+        ]
+      },
+      {
+        "term": "monaco.editor",
+        "count": 20,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/34252.8a8e7b9a6993939d.js",
+          "fcore/assets/static/js/async/9870.93012b1382.js",
+          "fcore/assets/static/js/async/hackerrank_r_attempt_report.1a32fb8aa1.js",
+          "fcore/assets/static/js/async/hackerrank_r_test_question_create.3332146aa4.js",
+          "pair-frontend/_next/static/chunks/22135.fd513ae664ddbe75.js"
+        ]
+      },
+      {
+        "term": "vscode-web",
+        "count": 19,
+        "sample_files": [
+          "fcore/assets/static/js/async/1432.1f26aa0016.js",
+          "fcore/assets/static/js/async/6927.b0799c2199.js",
+          "fcore/assets/static/js/async/7689.0e893ee33b.js",
+          "fcore/assets/static/js/async/8729.5cb073ca1e.js",
+          "fcore/assets/static/js/async/hackerrank_compatibility.b8fda0b7c9.js"
+        ]
+      },
+      {
+        "term": "codeshell",
+        "count": 18,
+        "sample_files": [
+          "fcore/assets/static/js/async/5740.6f2e622e80.js"
+        ]
+      },
+      {
+        "term": "Pusher",
+        "count": 11,
+        "sample_files": [
+          "fcore/assets/static/js/async/7689.0e893ee33b.js",
+          "fcore/assets/static/js/async/hackerrank_r_interviews_report_view.92abb7ec6b.js",
+          "fcore/assets/static/js/async/hackerrank_r_work.6098f068ec.js"
+        ]
+      },
+      {
+        "term": "codeMirror",
+        "count": 10,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/45387.cf785d1933b0f5d7.js",
+          "ai-interviews/_next/static/chunks/83308.cfa792d60e9ced9e.js"
+        ]
+      },
+      {
+        "term": "firepad",
+        "count": 9,
+        "sample_files": [
+          "fcore/assets/static/js/async/377.c54fbcfab6.js",
+          "pair-frontend/_next/static/chunks/22135.fd513ae664ddbe75.js",
+          "pair-frontend/_next/static/chunks/51174.08ec10f913e26984.js"
+        ]
+      },
+      {
+        "term": "Yjs",
+        "count": 8,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/122b6677.81f819257a261642.js",
+          "ai-interviews/_next/static/chunks/34252.8a8e7b9a6993939d.js",
+          "ai-interviews/_next/static/chunks/3db2e58a.960dfa7508db0652.js",
+          "pair-frontend/_next/static/chunks/61622.8a737222ae15c28e.js",
+          "pair-frontend/_next/static/chunks/6be7e44c.93df4786b9326c40.js"
+        ]
+      },
+      {
+        "term": "CodePair",
+        "count": 5,
+        "sample_files": [
+          "fcore/assets/static/js/async/4417.fa3fd4d3ce.js",
+          "fcore/assets/static/js/async/hackerrank_r_integration_settings.b28a0c68af.js",
+          "pair-frontend/_next/static/chunks/78034-a560d38cffd360d6.js"
+        ]
+      },
+      {
+        "term": "Firepad",
+        "count": 5,
+        "sample_files": [
+          "pair-frontend/_next/static/chunks/22135.fd513ae664ddbe75.js",
+          "pair-frontend/_next/static/chunks/78034-a560d38cffd360d6.js"
+        ]
+      },
+      {
+        "term": "YJS",
+        "count": 3,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/122b6677.81f819257a261642.js",
+          "ai-interviews/_next/static/chunks/3db2e58a.960dfa7508db0652.js",
+          "pair-frontend/_next/static/chunks/6be7e44c.93df4786b9326c40.js"
+        ]
+      },
+      {
+        "term": "Monaco-Editor",
+        "count": 3,
+        "sample_files": [
+          "fcore/assets/static/js/async/2722.e17e7e0fda.js",
+          "fcore/assets/static/js/async/hackerrank_r_questions_download.4aaa626ce5.js",
+          "fcore/assets/static/js/async/hackerrank_r_test_question_create.3332146aa4.js"
+        ]
+      },
+      {
+        "term": "Codepair",
+        "count": 3,
+        "sample_files": [
+          "fcore/assets/static/js/async/4417.fa3fd4d3ce.js"
+        ]
+      },
+      {
+        "term": "socket.io",
+        "count": 3,
+        "sample_files": [
+          "fcore/assets/static/js/async/496.14a464eade.js"
+        ]
+      },
+      {
+        "term": "agora",
+        "count": 3,
+        "sample_files": [
+          "pair-frontend/_next/static/chunks/21969.801535051ef92fe6.js",
+          "pair-frontend/_next/static/chunks/22400.3bc07ad81cf43ad0.js",
+          "pair-frontend/_next/static/chunks/40288.c5224566730f800e.js"
+        ]
+      },
+      {
+        "term": "Xterm",
+        "count": 3,
+        "sample_files": [
+          "pair-frontend/_next/static/chunks/29704.1302e4c6fe0d5c9e.js",
+          "pair-frontend/_next/static/chunks/66995.688a75d465cac112.js"
+        ]
+      },
+      {
+        "term": "CODEPAIR",
+        "count": 2,
+        "sample_files": [
+          "fcore/assets/static/js/async/1432.1f26aa0016.js"
+        ]
+      },
+      {
+        "term": "Socket.IO",
+        "count": 1,
+        "sample_files": [
+          "fcore/assets/static/js/async/496.14a464eade.js"
+        ]
+      },
+      {
+        "term": "twilio-video",
+        "count": 1,
+        "sample_files": [
+          "fcore/assets/static/js/async/hackerrank_compatibility.b8fda0b7c9.js"
+        ]
+      }
+    ],
+    "ai_providers": [
+      {
+        "term": "vertex",
+        "count": 402,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/1669.f23fab094a5dc25b.js",
+          "ai-interviews/_next/static/chunks/2cc084c3.5a3d41b6ee5c60d7.js",
+          "ai-interviews/_next/static/chunks/34911.67e74b10a9fcc34c.js",
+          "ai-interviews/_next/static/chunks/38118.231a72b3a88009bb.js",
+          "ai-interviews/_next/static/chunks/61146.86bcd13990cde7e6.js"
+        ]
+      },
+      {
+        "term": "claude",
+        "count": 81,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/1f8aec76.0de32d9755112926.js",
+          "ai-interviews/_next/static/chunks/34252.8a8e7b9a6993939d.js",
+          "ai-interviews/_next/static/chunks/87784-35fb794bc49077c6.js",
+          "ai-interviews/_next/static/chunks/8923-bc8e5d71da86e93f.js",
+          "fcore/assets/static/js/async/1432.1f26aa0016.js"
+        ]
+      },
+      {
+        "term": "VERTEX",
+        "count": 45,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/2cc084c3.5a3d41b6ee5c60d7.js",
+          "fcore/assets/static/js/async/8711.4bebe8b1af.js",
+          "pair-frontend/_next/static/chunks/4ead511a.5e3d945d337f92ae.js"
+        ]
+      },
+      {
+        "term": "Vertex",
+        "count": 31,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/11592.47c9a52ebb0ac1a8.js",
+          "ai-interviews/_next/static/chunks/19583.8e9f02bd2ce72568.js",
+          "ai-interviews/_next/static/chunks/22338.9f7c31e861598da6.js",
+          "ai-interviews/_next/static/chunks/23110.4999a6a3db1bc4b5.js",
+          "ai-interviews/_next/static/chunks/2cc084c3.5a3d41b6ee5c60d7.js"
+        ]
+      },
+      {
+        "term": "Claude",
+        "count": 13,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/1f8aec76.0de32d9755112926.js",
+          "ai-interviews/_next/static/chunks/pages/sample-report-8d5c5f45a4f3e0b9.js",
+          "fcore/assets/static/js/async/3547.6313348498.js",
+          "fcore/assets/static/js/async/hackerrank_r_interviews_list.e88e2a7dd1.js",
+          "fcore/assets/static/js/async/hackerrank_r_testreportslisting.79a5605939.js"
+        ]
+      },
+      {
+        "term": "OpenAI",
+        "count": 12,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/87784-35fb794bc49077c6.js",
+          "fcore/assets/static/js/async/1432.1f26aa0016.js",
+          "fcore/assets/static/js/async/7689.0e893ee33b.js",
+          "pair-frontend/_next/static/chunks/45594-0837fd9299616ae9.js"
+        ]
+      },
+      {
+        "term": "gemini",
+        "count": 7,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/1f8aec76.0de32d9755112926.js",
+          "ai-interviews/_next/static/chunks/6db77ab7-ed98598d7e292d7c.js",
+          "fcore/assets/static/js/async/7220.ecf0cf665a.js",
+          "fcore/assets/static/js/async/9672.7aa69a8e33.js",
+          "pair-frontend/_next/static/chunks/d8f5504a.c41f4f0afeb4a18b.js"
+        ]
+      },
+      {
+        "term": "gpt-5",
+        "count": 6,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/1f8aec76.0de32d9755112926.js",
+          "pair-frontend/_next/static/chunks/d8f5504a.c41f4f0afeb4a18b.js"
+        ]
+      },
+      {
+        "term": "GPT-5",
+        "count": 6,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/1f8aec76.0de32d9755112926.js",
+          "pair-frontend/_next/static/chunks/d8f5504a.c41f4f0afeb4a18b.js"
+        ]
+      },
+      {
+        "term": "assemblyai",
+        "count": 5,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/57714-be38192024ee68c5.js",
+          "ai-interviews/_next/static/chunks/63371-7ede7360e90601b3.js",
+          "fcore/assets/static/js/async/147.05bf606398.js"
+        ]
+      },
+      {
+        "term": "Anthropic",
+        "count": 4,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/87784-35fb794bc49077c6.js",
+          "fcore/assets/static/js/async/1432.1f26aa0016.js",
+          "fcore/assets/static/js/async/7689.0e893ee33b.js",
+          "pair-frontend/_next/static/chunks/45594-0837fd9299616ae9.js"
+        ]
+      },
+      {
+        "term": "Gemini",
+        "count": 3,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/1f8aec76.0de32d9755112926.js",
+          "fcore/assets/static/js/async/3547.6313348498.js",
+          "pair-frontend/_next/static/chunks/d8f5504a.c41f4f0afeb4a18b.js"
+        ]
+      },
+      {
+        "term": "anthropic",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/1f8aec76.0de32d9755112926.js",
+          "pair-frontend/_next/static/chunks/d8f5504a.c41f4f0afeb4a18b.js"
+        ]
+      },
+      {
+        "term": "openai",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "whisper",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/6db77ab7-ed98598d7e292d7c.js",
+          "ai-interviews/_next/static/chunks/react-syntax-highlighter_languages_refractor_uorazor.17b0975492255af2.js"
+        ]
+      },
+      {
+        "term": "AssemblyAI",
+        "count": 1,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/57714-be38192024ee68c5.js"
+        ]
+      }
+    ],
+    "api_endpoints": [
+      {
+        "term": "/x/api/v1/editor_uploads",
+        "count": 14,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/pages/_app-d55f336f4c9bd7b8.js",
+          "fcore/assets/static/js/async/5515.c5a1ec4937.js",
+          "fcore/assets/static/js/async/8711.4bebe8b1af.js",
+          "fcore/assets/static/js/async/9086.10bbc0b8fb.js",
+          "fcore/assets/static/js/async/9597.4465835d9b.js"
+        ]
+      },
+      {
+        "term": "/ai-interviews",
+        "count": 13,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/48230-002b461a34429541.js",
+          "ai-interviews/_next/static/chunks/main-f66a5d0ac3a4d07a.js",
+          "ai-interviews/_next/static/chunks/pages/_app-d55f336f4c9bd7b8.js",
+          "fcore/assets/static/js/async/hackerrank_r_app.3fc36c8815.js",
+          "fcore/assets/static/js/async/hackerrank_r_work.6098f068ec.js"
+        ]
+      },
+      {
+        "term": "/rest/paper/",
+        "count": 7,
+        "sample_files": [
+          "pair-frontend/_next/static/chunks/40790-b7238e645b21fa35.js"
+        ]
+      },
+      {
+        "term": "/api/questions",
+        "count": 6,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/1f8aec76.0de32d9755112926.js",
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/d8f5504a.c41f4f0afeb4a18b.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "/api/files/search",
+        "count": 6,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/1f8aec76.0de32d9755112926.js",
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/d8f5504a.c41f4f0afeb4a18b.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "/api/files/content",
+        "count": 6,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "/api/files",
+        "count": 6,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "/api/files/directory",
+        "count": 6,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "/api/files/rename",
+        "count": 6,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "/api/files/tree",
+        "count": 6,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "/api/git/diff",
+        "count": 6,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "/api/sessions/new",
+        "count": 6,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "/api/sessions/",
+        "count": 6,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js"
+        ]
+      },
+      {
+        "term": "/api/sessions/metadata",
+        "count": 4,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/1f8aec76.0de32d9755112926.js",
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/d8f5504a.c41f4f0afeb4a18b.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "/api/attachments",
+        "count": 4,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "/api/git/head",
+        "count": 4,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "/api/git/restore",
+        "count": 4,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "/api/models",
+        "count": 4,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "/api/ports",
+        "count": 4,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "/api/skills",
+        "count": 4,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "/api/skills/git",
+        "count": 4,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "/api/sessions/live",
+        "count": 4,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "/pair/",
+        "count": 4,
+        "sample_files": [
+          "pair-frontend/_next/static/chunks/23868-761e7cde9f0b23ce.js",
+          "pair-frontend/_next/static/chunks/40790-b7238e645b21fa35.js",
+          "pair-frontend/_next/static/chunks/app/pair/[slug]/(interview)/lobby/page-e6e5c6fae345c449.js"
+        ]
+      },
+      {
+        "term": "/v1/accounts:signInWithPhoneNumber",
+        "count": 4,
+        "sample_files": [
+          "pair-frontend/_next/static/chunks/4b0c18d3-ca09d194c681ec5d.js"
+        ]
+      },
+      {
+        "term": "/ai-interviews/_next/image",
+        "count": 3,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/54587-014df872791eed2f.js",
+          "ai-interviews/_next/static/chunks/main-f66a5d0ac3a4d07a.js"
+        ]
+      },
+      {
+        "term": "/api",
+        "count": 3,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/main-f66a5d0ac3a4d07a.js",
+          "pair-frontend/_next/static/chunks/50953-0379cb90b520e121.js"
+        ]
+      },
+      {
+        "term": "/ai-interviews/sample-report/sample-recording.mp4",
+        "count": 3,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/pages/sample-report-8d5c5f45a4f3e0b9.js"
+        ]
+      },
+      {
+        "term": "/v1/web/start",
+        "count": 3,
+        "sample_files": [
+          "fcore/assets/static/js/async/7836.d87d8768e0.js"
+        ]
+      },
+      {
+        "term": "/x/api/v3/interviews/",
+        "count": 3,
+        "sample_files": [
+          "pair-frontend/_next/static/chunks/40790-b7238e645b21fa35.js"
+        ]
+      },
+      {
+        "term": "/v1/accounts:signInWithEmailLink",
+        "count": 3,
+        "sample_files": [
+          "pair-frontend/_next/static/chunks/4b0c18d3-ca09d194c681ec5d.js"
+        ]
+      },
+      {
+        "term": "/api/chat",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/039d370b.08c4782d736c238d.js",
+          "ai-interviews/_next/static/chunks/4351cdd9.abef2cbccde97bf7.js"
+        ]
+      },
+      {
+        "term": "/api/native-agent-sessions",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/1f8aec76.0de32d9755112926.js",
+          "pair-frontend/_next/static/chunks/d8f5504a.c41f4f0afeb4a18b.js"
+        ]
+      },
+      {
+        "term": "/api/notebooks/clear-outputs",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/3a1f3a3b.38eb12758e7faf7b.js",
+          "pair-frontend/_next/static/chunks/b31d3dc1.5cd2424215a904ae.js"
+        ]
+      },
+      {
+        "term": "/api/notebooks/session",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/3a1f3a3b.38eb12758e7faf7b.js",
+          "pair-frontend/_next/static/chunks/b31d3dc1.5cd2424215a904ae.js"
+        ]
+      },
+      {
+        "term": "/api/notebooks/status",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/3a1f3a3b.38eb12758e7faf7b.js",
+          "pair-frontend/_next/static/chunks/b31d3dc1.5cd2424215a904ae.js"
+        ]
+      },
+      {
+        "term": "/api/notebooks/conflict",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/3a1f3a3b.38eb12758e7faf7b.js",
+          "pair-frontend/_next/static/chunks/b31d3dc1.5cd2424215a904ae.js"
+        ]
+      },
+      {
+        "term": "/api/notebooks/save",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/3a1f3a3b.38eb12758e7faf7b.js",
+          "pair-frontend/_next/static/chunks/b31d3dc1.5cd2424215a904ae.js"
+        ]
+      },
+      {
+        "term": "/api/notebooks/resolve-conflict",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/3a1f3a3b.38eb12758e7faf7b.js",
+          "pair-frontend/_next/static/chunks/b31d3dc1.5cd2424215a904ae.js"
+        ]
+      },
+      {
+        "term": "/x/api/v1/tests/",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/4ecee8c4-18c02a4262287c7f.js",
+          "ai-interviews/_next/static/chunks/pages/interviewers/[interviewId]/candidates/[attemptId]/session-playback-f6b55e5bed7ad4e1.js"
+        ]
+      },
+      {
+        "term": "/api/files/csv",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "/api/search",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "/api/sessions",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "/api/sessions/:directory/:file",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "/api/sessions/:sessionId",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "/api/attachments/:attachmentId/content",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "/api/skills/:skillName",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "/api/notebooks/validate",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "/api/mcp/servers",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "/api/agent-features",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "/api/subagents",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js",
+          "pair-frontend/_next/static/chunks/fde3b616.2b483e6acb73a567.js"
+        ]
+      },
+      {
+        "term": "/integrity-override",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/66830-5e663308fec7a4cd.js",
+          "ai-interviews/_next/static/chunks/pages/sample-report-8d5c5f45a4f3e0b9.js"
+        ]
+      },
+      {
+        "term": "/ai-interviews/sample-report/screenshots/screenshot-1794834677.png",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/pages/sample-report-8d5c5f45a4f3e0b9.js"
+        ]
+      },
+      {
+        "term": "/ai-interviews/sample-report/screenshots/screenshot-1794834687.png",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/pages/sample-report-8d5c5f45a4f3e0b9.js"
+        ]
+      },
+      {
+        "term": "/ai-interviews/sample-report/screenshots/screenshot-1794834698.png",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/pages/sample-report-8d5c5f45a4f3e0b9.js"
+        ]
+      },
+      {
+        "term": "/ai-interviews/sample-report/webcam/webcam-1794834926.png",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/pages/sample-report-8d5c5f45a4f3e0b9.js"
+        ]
+      },
+      {
+        "term": "/ai-interviews/sample-report/webcam/webcam-1794834940.png",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/pages/sample-report-8d5c5f45a4f3e0b9.js"
+        ]
+      },
+      {
+        "term": "/ai-interviews/sample-report/webcam/webcam-1794835284.png",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/pages/sample-report-8d5c5f45a4f3e0b9.js"
+        ]
+      },
+      {
+        "term": "/x/api/v1/editor_uploads?response_type=json",
+        "count": 2,
+        "sample_files": [
+          "fcore/assets/static/js/async/227.84731dd8cf.js",
+          "fcore/assets/static/js/async/hackerrank_r_test_question_create.3332146aa4.js"
+        ]
+      },
+      {
+        "term": "/pair/changes",
+        "count": 2,
+        "sample_files": [
+          "fcore/assets/static/js/async/hackerrank_r_interviews_list.e88e2a7dd1.js",
+          "pair-frontend/_next/static/chunks/app/pair/[slug]/(interview)/layout-39023510cdba93fc.js"
+        ]
+      },
+      {
+        "term": "/api/interviews/",
+        "count": 2,
+        "sample_files": [
+          "pair-frontend/_next/static/chunks/40790-b7238e645b21fa35.js"
+        ]
+      },
+      {
+        "term": "/v1/accounts:signInWithCustomToken",
+        "count": 2,
+        "sample_files": [
+          "pair-frontend/_next/static/chunks/4b0c18d3-ca09d194c681ec5d.js"
+        ]
+      },
+      {
+        "term": "/v1/accounts:signInWithIdp",
+        "count": 2,
+        "sample_files": [
+          "pair-frontend/_next/static/chunks/4b0c18d3-ca09d194c681ec5d.js"
+        ]
+      },
+      {
+        "term": "/v1/accounts:signInWithPassword",
+        "count": 2,
+        "sample_files": [
+          "pair-frontend/_next/static/chunks/4b0c18d3-ca09d194c681ec5d.js"
+        ]
+      },
+      {
+        "term": "/v1/token",
+        "count": 2,
+        "sample_files": [
+          "pair-frontend/_next/static/chunks/4b0c18d3-ca09d194c681ec5d.js"
+        ]
+      },
+      {
+        "term": "/v2/accounts/mfaEnrollment:start",
+        "count": 2,
+        "sample_files": [
+          "pair-frontend/_next/static/chunks/4b0c18d3-ca09d194c681ec5d.js"
+        ]
+      },
+      {
+        "term": "/v2/accounts/mfaEnrollment:finalize",
+        "count": 2,
+        "sample_files": [
+          "pair-frontend/_next/static/chunks/4b0c18d3-ca09d194c681ec5d.js"
+        ]
+      },
+      {
+        "term": "/v2/accounts/mfaSignIn:finalize",
+        "count": 2,
+        "sample_files": [
+          "pair-frontend/_next/static/chunks/4b0c18d3-ca09d194c681ec5d.js"
+        ]
+      },
+      {
+        "term": "/api/av/debug-log",
+        "count": 2,
+        "sample_files": [
+          "pair-frontend/_next/static/chunks/94099-850b6094350507df.js"
+        ]
+      },
+      {
+        "term": "/api/events/status",
+        "count": 1,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/1f8aec76.0de32d9755112926.js"
+        ]
+      },
+      {
+        "term": "/restart",
+        "count": 1,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/1f8aec76.0de32d9755112926.js"
+        ]
+      },
+      {
+        "term": "/api/events",
+        "count": 1,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/1f8aec76.0de32d9755112926.js"
+        ]
+      },
+      {
+        "term": "/api/jupyter/",
+        "count": 1,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/3a1f3a3b.38eb12758e7faf7b.js"
+        ]
+      },
+      {
+        "term": "/v3/chat/history/",
+        "count": 1,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/4ecee8c4-18c02a4262287c7f.js"
+        ]
+      },
+      {
+        "term": "/api/skills/",
+        "count": 1,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js"
+        ]
+      },
+      {
+        "term": "/api/mcp/servers/",
+        "count": 1,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js"
+        ]
+      },
+      {
+        "term": "/api/subagents/",
+        "count": 1,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js"
+        ]
+      },
+      {
+        "term": "/api/files/media",
+        "count": 1,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js"
+        ]
+      },
+      {
+        "term": "/api/attachments/",
+        "count": 1,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/613edb57.27725df1e8eea30a.js"
+        ]
+      },
+      {
+        "term": "/v3/agent/chat",
+        "count": 1,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/75670-d14ad82a5a2cf855.js"
+        ]
+      },
+      {
+        "term": "/api/",
+        "count": 1,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/main-f66a5d0ac3a4d07a.js"
+        ]
+      }
+    ],
+    "ws_urls": [
+      {
+        "term": "wss://streaming.assemblyai.com/v3/ws",
+        "count": 2,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/57714-be38192024ee68c5.js",
+          "fcore/assets/static/js/async/147.05bf606398.js"
+        ]
+      },
+      {
+        "term": "ws://localhost",
+        "count": 2,
+        "sample_files": [
+          "fcore/assets/static/js/async/8729.5cb073ca1e.js",
+          "pair-frontend/_next/static/chunks/54812.44c351bdaf97e87e.js"
+        ]
+      },
+      {
+        "term": "ws://replace.me",
+        "count": 1,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/45387.cf785d1933b0f5d7.js"
+        ]
+      },
+      {
+        "term": "wss://websocket.in-vmprovider.projects.hrcdn.net/ws",
+        "count": 1,
+        "sample_files": [
+          "fcore/assets/static/js/async/1432.1f26aa0016.js"
+        ]
+      },
+      {
+        "term": "wss://websocket.us-vmprovider.projects.hrcdn.net/ws",
+        "count": 1,
+        "sample_files": [
+          "fcore/assets/static/js/async/1432.1f26aa0016.js"
+        ]
+      },
+      {
+        "term": "wss://transcribe.",
+        "count": 1,
+        "sample_files": [
+          "fcore/assets/static/js/async/147.05bf606398.js"
+        ]
+      },
+      {
+        "term": "wss://sdkgw.us1.twilio.com/v1/VideoEvents",
+        "count": 1,
+        "sample_files": [
+          "fcore/assets/static/js/async/hackerrank_compatibility.b8fda0b7c9.js"
+        ]
+      },
+      {
+        "term": "wss://global.vss.twilio.com/signaling",
+        "count": 1,
+        "sample_files": [
+          "fcore/assets/static/js/async/hackerrank_compatibility.b8fda0b7c9.js"
+        ]
+      }
+    ],
+    "external_hosts": [
+      {
+        "term": "https://www.hackerrank.com",
+        "count": 150,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/4734-801116c393e0c52f.js",
+          "ai-interviews/_next/static/chunks/pages/sample-report-8d5c5f45a4f3e0b9.js",
+          "fcore/assets/static/js/async/1432.1f26aa0016.js",
+          "fcore/assets/static/js/async/227.84731dd8cf.js",
+          "fcore/assets/static/js/async/274.4c70c91292.js"
+        ]
+      },
+      {
+        "term": "https://support.hackerrank.com",
+        "count": 113,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/pages/_app-d55f336f4c9bd7b8.js",
+          "fcore/assets/static/js/async/1432.1f26aa0016.js",
+          "fcore/assets/static/js/async/227.84731dd8cf.js",
+          "fcore/assets/static/js/async/4119.6f8d126e6c.js",
+          "fcore/assets/static/js/async/4417.fa3fd4d3ce.js"
+        ]
+      },
+      {
+        "term": "https://dpl4ab1046dad.cloudfront.net",
+        "count": 10,
+        "sample_files": [
+          "fcore/assets/static/js/async/hackerrank_desktop_app.932dd11a85.js",
+          "fcore/assets/static/js/async/secure_app.9c70203073.js",
+          "pair-frontend/_next/static/chunks/23868-761e7cde9f0b23ce.js"
+        ]
+      },
+      {
+        "term": "https://s3.amazonaws.com",
+        "count": 8,
+        "sample_files": [
+          "fcore/assets/static/js/async/hackerrank_r_scoring.07ee900010.js",
+          "fcore/assets/static/js/async/hackerrank_r_test_question_create.3332146aa4.js"
+        ]
+      },
+      {
+        "term": "https://candidatesupport.hackerrank.com",
+        "count": 7,
+        "sample_files": [
+          "fcore/assets/static/js/async/227.84731dd8cf.js",
+          "fcore/assets/static/js/async/9114.8db6c4fa66.js",
+          "fcore/assets/static/js/async/hackerrank_desktop_app.932dd11a85.js",
+          "fcore/assets/static/js/async/hackerrank_r_testsettings.ae821c5e85.js"
+        ]
+      },
+      {
+        "term": "https://downloads.hackerrank.com",
+        "count": 4,
+        "sample_files": [
+          "fcore/assets/static/js/async/3251.40f0c19d7f.js",
+          "fcore/assets/static/js/async/4119.6f8d126e6c.js",
+          "fcore/assets/static/js/async/hackerrank_r_work_homepage_hrds.a49b6bf9d7.js"
+        ]
+      },
+      {
+        "term": "https://demo.in-vmprovider.projects.hrcdn.net",
+        "count": 3,
+        "sample_files": [
+          "fcore/assets/static/js/async/1432.1f26aa0016.js",
+          "fcore/assets/static/js/async/7689.0e893ee33b.js",
+          "fcore/assets/static/js/async/hackerrank_compatibility.b8fda0b7c9.js"
+        ]
+      },
+      {
+        "term": "https://demo.us-vmprovider.projects.hrcdn.net",
+        "count": 3,
+        "sample_files": [
+          "fcore/assets/static/js/async/1432.1f26aa0016.js",
+          "fcore/assets/static/js/async/7689.0e893ee33b.js",
+          "fcore/assets/static/js/async/hackerrank_compatibility.b8fda0b7c9.js"
+        ]
+      },
+      {
+        "term": "https://demo.vscode-web.hrcdn.net",
+        "count": 3,
+        "sample_files": [
+          "fcore/assets/static/js/async/1432.1f26aa0016.js",
+          "fcore/assets/static/js/async/7689.0e893ee33b.js",
+          "fcore/assets/static/js/async/hackerrank_compatibility.b8fda0b7c9.js"
+        ]
+      },
+      {
+        "term": "https://www.ironpack-packager.hrcdn.net",
+        "count": 3,
+        "sample_files": [
+          "fcore/assets/static/js/async/1432.1f26aa0016.js",
+          "fcore/assets/static/js/async/7689.0e893ee33b.js",
+          "fcore/assets/static/js/async/hackerrank_compatibility.b8fda0b7c9.js"
+        ]
+      },
+      {
+        "term": "https://main.ironpack.hrcdn.net",
+        "count": 3,
+        "sample_files": [
+          "fcore/assets/static/js/async/1432.1f26aa0016.js",
+          "fcore/assets/static/js/async/7689.0e893ee33b.js",
+          "fcore/assets/static/js/async/hackerrank_compatibility.b8fda0b7c9.js"
+        ]
+      },
+      {
+        "term": "https://ironpack.skills.hackerrank.com",
+        "count": 3,
+        "sample_files": [
+          "fcore/assets/static/js/async/1432.1f26aa0016.js",
+          "fcore/assets/static/js/async/7689.0e893ee33b.js",
+          "fcore/assets/static/js/async/hackerrank_compatibility.b8fda0b7c9.js"
+        ]
+      },
+      {
+        "term": "https://platform.ai.hackerrank.com",
+        "count": 3,
+        "sample_files": [
+          "fcore/assets/static/js/async/147.05bf606398.js",
+          "fcore/assets/static/js/async/4279.0bb794d7ba.js",
+          "fcore/assets/static/js/async/hackerrank_r_app.3fc36c8815.js"
+        ]
+      },
+      {
+        "term": "https://staging-identitytoolkit.sandbox.googleapis.com",
+        "count": 3,
+        "sample_files": [
+          "fcore/assets/static/js/async/2095.c958ec62f9.js"
+        ]
+      },
+      {
+        "term": "https://securetoken.googleapis.com",
+        "count": 3,
+        "sample_files": [
+          "fcore/assets/static/js/async/2095.c958ec62f9.js"
+        ]
+      },
+      {
+        "term": "https://identitytoolkit.googleapis.com",
+        "count": 3,
+        "sample_files": [
+          "fcore/assets/static/js/async/2095.c958ec62f9.js"
+        ]
+      },
+      {
+        "term": "https://staging-securetoken.sandbox.googleapis.com",
+        "count": 2,
+        "sample_files": [
+          "fcore/assets/static/js/async/2095.c958ec62f9.js"
+        ]
+      },
+      {
+        "term": "https://metrics.hackerrank.com",
+        "count": 2,
+        "sample_files": [
+          "fcore/assets/static/js/async/hackerrank_r_app.3fc36c8815.js"
+        ]
+      },
+      {
+        "term": "https://hrw-guides.s3.amazonaws.com",
+        "count": 2,
+        "sample_files": [
+          "fcore/assets/static/js/async/hackerrank_r_test_question_create.3332146aa4.js"
+        ]
+      },
+      {
+        "term": "https://dmogdx0jrul3u.cloudfront.net",
+        "count": 2,
+        "sample_files": [
+          "pair-frontend/_next/static/chunks/e55dabe5.4ce167f4201a6bad.js"
+        ]
+      },
+      {
+        "term": "https://content.pendo.hackerrank.com",
+        "count": 1,
+        "sample_files": [
+          "ai-interviews/_next/static/chunks/pages/_app-d55f336f4c9bd7b8.js"
+        ]
+      },
+      {
+        "term": "https://www.vscode-web-cdn-fe.hackerrank.link",
+        "count": 1,
+        "sample_files": [
+          "fcore/assets/static/js/async/1432.1f26aa0016.js"
+        ]
+      },
+      {
+        "term": "https://www.vscode-web.hrcdn.net",
+        "count": 1,
+        "sample_files": [
+          "fcore/assets/static/js/async/1432.1f26aa0016.js"
+        ]
+      },
+      {
+        "term": "https://appgateway-central.private.hackerrank.link",
+        "count": 1,
+        "sample_files": [
+          "fcore/assets/static/js/async/147.05bf606398.js"
+        ]
+      },
+      {
+        "term": "https://staging-www.sandbox.googleapis.com",
+        "count": 1,
+        "sample_files": [
+          "fcore/assets/static/js/async/2095.c958ec62f9.js"
+        ]
+      },
+      {
+        "term": "https://test-securetoken.sandbox.googleapis.com",
+        "count": 1,
+        "sample_files": [
+          "fcore/assets/static/js/async/2095.c958ec62f9.js"
+        ]
+      },
+      {
+        "term": "https://test-identitytoolkit.sandbox.googleapis.com",
+        "count": 1,
+        "sample_files": [
+          "fcore/assets/static/js/async/2095.c958ec62f9.js"
+        ]
+      },
+      {
+        "term": "https://security.hackerrank.com",
+        "count": 1,
+        "sample_files": [
+          "fcore/assets/static/js/async/227.84731dd8cf.js"
+        ]
+      },
+      {
+        "term": "https://js.pusher.com",
+        "count": 1,
+        "sample_files": [
+          "fcore/assets/static/js/async/7689.0e893ee33b.js"
+        ]
+      },
+      {
+        "term": "https://design-1887273-test.hrcdn.net",
+        "count": 1,
+        "sample_files": [
+          "fcore/assets/static/js/async/hackerrank_compatibility.b8fda0b7c9.js"
+        ]
+      },
+      {
+        "term": "https://cdn.hackerrank.com",
+        "count": 1,
+        "sample_files": [
+          "fcore/assets/static/js/async/hackerrank_compatibility.b8fda0b7c9.js"
+        ]
+      },
+      {
+        "term": "https://sync-store.hackerrank.com",
+        "count": 1,
+        "sample_files": [
+          "fcore/assets/static/js/async/hackerrank_compatibility.b8fda0b7c9.js"
+        ]
+      },
+      {
+        "term": "https://sdk.twilio.com",
+        "count": 1,
+        "sample_files": [
+          "fcore/assets/static/js/async/hackerrank_compatibility.b8fda0b7c9.js"
+        ]
+      },
+      {
+        "term": "https://networktest.twilio.com",
+        "count": 1,
+        "sample_files": [
+          "fcore/assets/static/js/async/hackerrank_compatibility.b8fda0b7c9.js"
+        ]
+      },
+      {
+        "term": "https://media.twiliocdn.com",
+        "count": 1,
+        "sample_files": [
+          "fcore/assets/static/js/async/hackerrank_compatibility.b8fda0b7c9.js"
+        ]
+      },
+      {
+        "term": "https://d1ce3iv5vajdy.cloudfront.net",
+        "count": 1,
+        "sample_files": [
+          "fcore/assets/static/js/async/hackerrank_r_app.3fc36c8815.js"
+        ]
+      },
+      {
+        "term": "https://hr-logos.s3.amazonaws.com",
+        "count": 1,
+        "sample_files": [
+          "fcore/assets/static/js/async/hackerrank_r_interview.9891599500.js"
+        ]
+      },
+      {
+        "term": "https://status.hackerrank.com",
+        "count": 1,
+        "sample_files": [
+          "fcore/assets/static/js/async/hackerrank_r_pricing.d628c35722.js"
+        ]
+      },
+      {
+        "term": "https://hr-filepicker.s3.amazonaws.com",
+        "count": 1,
+        "sample_files": [
+          "fcore/assets/static/js/async/hackerrank_r_scoring.07ee900010.js"
+        ]
+      },
+      {
+        "term": "https://hrx-projects.s3.amazonaws.com",
+        "count": 1,
+        "sample_files": [
+          "fcore/assets/static/js/async/hackerrank_r_test_question_create.3332146aa4.js"
+        ]
+      },
+      {
+        "term": "https://content-engine.hackerrank.com",
+        "count": 1,
+        "sample_files": [
+          "fcore/assets/static/js/async/hackerrank_r_work.6098f068ec.js"
+        ]
+      },
+      {
+        "term": "https://excalidraw-room-persistence.firebaseio.com",
+        "count": 1,
+        "sample_files": [
+          "pair-frontend/_next/static/chunks/50009.e3b736152ad30cf9.js"
+        ]
+      }
+    ]
+  }
+}

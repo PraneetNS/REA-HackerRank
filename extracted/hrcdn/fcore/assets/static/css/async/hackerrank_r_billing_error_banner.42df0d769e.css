@@ -1,0 +1,1 @@
+.billing-error-banner{z-index:100;background:var(--hr-critical-70);justify-content:center;align-items:center;width:100%;height:50px;font-size:13px;line-height:50px;display:flex;position:fixed;top:0;color:#fff!important}.billing-error-banner--link{text-decoration:underline;color:#fff!important;font-weight:700!important}

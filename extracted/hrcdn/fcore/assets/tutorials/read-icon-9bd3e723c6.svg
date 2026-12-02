@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="26px" height="31px" viewBox="0 0 26 31" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 39.1 (31720) - http://www.bohemiancoding.com/sketch -->
+    <title>Read</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <path d="M0,0.996315107 C0,0.446065467 0.443316423,0 1.00768746,0 L19.312625,0 C19.8691555,0 20.6398749,0.310631518 21.0439145,0.703379346 L24.9621127,4.51207476 C25.3617471,4.90054044 25.6857147,5.66299318 25.6857147,6.2104397 L25.6857143,30.0050144 C25.6857143,30.5545298 25.2398906,31 24.6788038,31 L1.00691044,31 C0.45080916,31 0,30.5617743 0,30.0036849 L0,0.996315107 Z" id="path-1"></path>
+        <mask id="mask-2" maskContentUnits="userSpaceOnUse" maskUnits="objectBoundingBox" x="0" y="0" width="25.6857147" height="31" fill="white">
+            <use xlink:href="#path-1"></use>
+        </mask>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Landing_Page" transform="translate(-467.000000, -375.000000)">
+            <g id="Landing-page" transform="translate(423.000000, 138.000000)">
+                <g transform="translate(43.000000, 47.132992)" id="Read">
+                    <g transform="translate(1.000000, 189.867008)">
+                        <g>
+                            <use id="Rectangle-2" stroke="#939FB0" mask="url(#mask-2)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="#FFFFFF" xlink:href="#path-1"></use>
+                            <path d="M21,16.75 L5,16.75" id="Line" stroke="#20CA61" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                            <path d="M5,20.75 L18.0300007,20.75" id="Line-Copy" stroke="#20CA61" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                            <path d="M5,12.75 L18.0300007,12.75" id="Line-Copy" stroke="#20CA61" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                            <path d="M21,24.75 L5,24.75" id="Line-Copy-2" stroke="#20CA61" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                            <path d="M17.5613853,1.46037303 C17.5613853,0.907321351 17.9415467,0.677461697 18.4211019,0.953060173 L22.0202638,3.02148447 L24.835709,7.17789927 C25.1432593,7.63193287 24.9491013,7.99999984 24.4007521,7.99999985 L18.5532112,7.99999998 C18.0054409,7.99999999 17.5613853,7.55085845 17.5613853,6.99861135 L17.5613853,1.46037303 Z" id="Rectangle-12" fill="#939FB0"></path>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

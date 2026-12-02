@@ -1,0 +1,1 @@
+self.onmessage=()=>{},_N_E={};

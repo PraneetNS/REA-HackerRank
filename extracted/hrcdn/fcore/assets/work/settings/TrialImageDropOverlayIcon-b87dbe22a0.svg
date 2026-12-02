@@ -1,0 +1,10 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="0" y="0" width="0" height="0"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(16px);clip-path:url(#bgblur_0_7_2378_clip_path);height:100%;width:100%"></div></foreignObject><circle data-figma-bg-blur-radius="32" cx="40" cy="40" r="39.5" fill="#FFE8DC" stroke="#EE4F09" stroke-linecap="round" stroke-dasharray="2 4"/>
+<path d="M53 27C51.5849 25.2334 49.9091 24.583 47.1713 24.583H32.7513C27.7313 24.583 24.583 28.1397 24.583 33.173V46.7497C24.583 49.3943 25.4485 51.6312 27 53.1588M54.872 30C55.1794 30.9655 55.3395 32.0313 55.338 33.173V46.7497C55.338 51.783 52.2047 55.3397 47.163 55.3397H32.7513C31.3433 55.3397 30.5 55.5 29.5 55" stroke="#EE4F09" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M37.8389 34.6417C37.8389 36.3417 36.4622 37.7184 34.7622 37.7184C33.0639 37.7184 31.6855 36.3417 31.6855 34.6417C31.6855 32.9417 33.0639 31.5651 34.7622 31.5651C36.4605 31.5667 37.8372 32.9434 37.8389 34.6417Z" stroke="#EE4F09" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M55.345 44.9184C53.8067 43.3351 50.8483 40.1367 47.6317 40.1367C44.4133 40.1367 42.5583 47.1917 39.4633 47.1917C36.3683 47.1917 33.5567 44.0017 31.0767 46.0467C28.5967 48.0901 26.25 52.2684 26.25 52.2684" stroke="#EE4F09" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M56 24L24 56" stroke="#EE4F09" stroke-width="3.04298" stroke-linecap="round" stroke-linejoin="round"/>
+<defs>
+<clipPath id="bgblur_0_7_2378_clip_path" transform="translate(0 0)"><circle cx="40" cy="40" r="39.5"/>
+</clipPath></defs>
+</svg>

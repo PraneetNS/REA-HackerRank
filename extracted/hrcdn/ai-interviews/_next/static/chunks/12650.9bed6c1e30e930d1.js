@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[12650],{12650:(e,l,s)=>{s.r(l),s.d(l,{default:()=>k});var t=s(99829),u=s(73654);let k=(0,t.pM)({__name:"CollectionCookies",setup:e=>(e,l)=>((0,t.uX)(),(0,t.Wv)(u.A,null,{title:(0,t.k6)(()=>[...l[0]||(l[0]=[(0,t.eW)("Cookies",-1)])]),_:1}))})}}]);

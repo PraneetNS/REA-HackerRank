@@ -1,0 +1,1 @@
+"use strict";(globalThis.rspackChunkfrontend_core=globalThis.rspackChunkfrontend_core||[]).push([[5968],{467790(a,e,r){r.r(e),r.d(e,{default:()=>o});var s=r(474848);r(296540);var n=r(694824),o=()=>(0,s.jsx)(n.default,{withHeader:!1,withFooter:!1,legacyContainerClassName:"hr-p-b-3 open-sans-font"})}}]);

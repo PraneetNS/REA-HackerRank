@@ -1,0 +1,1 @@
+"use strict";(globalThis.rspackChunkfrontend_core=globalThis.rspackChunkfrontend_core||[]).push([[6832],{646005(r,e,s){s.r(e),s.d(e,{default:()=>n});var a=s(474848);function c(r){return(0,a.jsx)("div",{className:"mock-tests-performance",children:"MockTestsPerformance"})}s(296540),c.defaultProps={};var n=c}}]);
